@@ -5,9 +5,17 @@ title: Credits, licences, and privacy
 
 ## Privacy
 
-Turmites is fully offline by design. It has no network entitlement, so it cannot make a network connection; it collects no telemetry and no analytics; nothing you do in it ever leaves your Mac. Everything the app shows - every chapter, preset, thumbnail, and figure - ships inside the bundle, and every image in it is rendered by the app's own engine, never copied from a publication.
+**Turmites privacy policy** · Liam Welsh · 20 December 2026
 
-The only files the app reads or writes are the ones you choose through the open and save panels: experiments (.turmite), survey results (.turmitesurvey), pattern text, PNG and CSV exports, plus its own autosave in Application Support.
+Turmites and its Quick Look extensions work on your Mac. They send no personal data, files or usage information to the developer or third parties. There is no account, advertising, tracking, analytics service or remote simulation. You can use every experiment offline.
+
+**What stays on your Mac.** Settings and a local session snapshot let you pick up where you left off. The snapshot can include your experiment, notes, colours, view and lesson progress. A later successful autosave replaces the previous snapshot. Settings persist until changed or removed. Finder can display previews of your experiments. macOS may retain recent document names, thumbnails and diagnostic reports according to your system settings.
+
+**Your choices.** Save anything you want to keep before starting a new experiment. Choose File → New Experiment and quit normally to replace the last experiment in the autosave. File → Open Recent → Clear Menu clears the app's recent document list. Delete saved files and exports in Finder when you no longer need them. Copies you put in a synced folder, backups or shared locations follow the policies of those services.
+
+**Private support.** Email Liam Welsh at [PlateMath.support@gmail.com](mailto:PlateMath.support@gmail.com?subject=Turmites) with Turmites in the subject. The link opens your mail app. You choose what to send. Your address, message and any attachments are used to answer your enquiry and investigate problems. You can use the same address to ask about privacy or request deletion of your correspondence.
+
+**Public support.** Opening the [online privacy policy](https://github.com/lcww1/turmites-macos/blob/main/Turmites/Resources/Help/help10.md#privacy) or [GitHub Issues](https://github.com/lcww1/turmites-macos/issues) uses your browser. GitHub handles those visits under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Issues are public. Only share information you want others to see. Reports are used to investigate problems and may stay visible after a ticket is closed. Use GitHub's editing and removal controls for material you have posted. Never post private contact details, student work or unedited crash reports.
 
 ## Software licences
 
@@ -39,7 +47,7 @@ The engine tests credit The On-Line Encyclopedia of Integer Sequences, A255938, 
 
 ## If something goes wrong
 
-Turmites keeps no diary of its own and sends nothing anywhere, so a report is yours to assemble. Note the version (Turmites > About Turmites), the rule, the step, and what you did last; if a saved experiment reproduces the problem, keep the .turmite file. After a crash, macOS writes a report named Turmites-<date>.ips to ~/Library/Logs/DiagnosticReports (also listed under Crash Reports in the Console app); attach the newest one. Check reports and saved experiments for personal details before sharing them.
+For a public report, include the app version (Turmites → About Turmites), macOS version, rule, starting conditions, step and what you expected to happen. Reproduce with a new experiment if possible. Leave out personal file paths, notes, account names and other identifying information. Only share diagnostic material after reviewing it. Optional renderer diagnostics, when explicitly enabled, write performance counters locally in Application Support.
 
 ## The app
 
