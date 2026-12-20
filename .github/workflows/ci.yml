@@ -1,0 +1,65 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  engine-tests:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Select Xcode 26
+        # The image names its bundle by full version (Xcode_26.6.app today),
+        # so select the newest 26.x and fail loudly when there is none.
+        run: |
+          dir=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          [ -n "$dir" ] || { echo "no Xcode 26.x on this image"; ls /Applications | grep -i xcode; exit 1; }
+          sudo xcode-select -s "$dir/Contents/Developer"
+          xcodebuild -version
+          xcodebuild -version | grep -q '^Xcode 26\.' || exit 1
+      - name: Run engine tests and release benchmarks
+        working-directory: Packages/TurmiteCore
+        run: swift test -c release -Xswiftc -warnings-as-errors
+
+  app:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Select Xcode 26
+        # The image names its bundle by full version (Xcode_26.6.app today),
+        # so select the newest 26.x and fail loudly when there is none.
+        run: |
+          dir=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          [ -n "$dir" ] || { echo "no Xcode 26.x on this image"; ls /Applications | grep -i xcode; exit 1; }
+          sudo xcode-select -s "$dir/Contents/Developer"
+          xcodebuild -version
+          xcodebuild -version | grep -q '^Xcode 26\.' || exit 1
+      - name: Build the Release app with Swift warnings treated as errors
+        run: xcodebuild -project Turmites.xcodeproj -scheme Turmites -configuration Release -destination 'platform=macOS' -derivedDataPath build/dd build CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO SWIFT_TREAT_WARNINGS_AS_ERRORS=YES
+      - name: Check sandbox, entitlements, versions and licence notices
+        run: Scripts/verify-bundle.sh build/dd/Build/Products/Release/Turmites.app
+      - name: Run app logic tests
+        run: xcodebuild test -project Turmites.xcodeproj -scheme Turmites -destination 'platform=macOS' -only-testing:TurmitesTests CODE_SIGNING_ALLOWED=NO
+
+  # Advisory: the committed .xcodeproj must be what project.yml generates.
+  # XcodeGen's output can differ between its releases, so a drift here is a
+  # warning to regenerate locally, never a red build on its own.
+  project-drift:
+    runs-on: macos-26
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Regenerate and compare
+        run: xcodegen generate && git diff --exit-code --stat -- Turmites.xcodeproj

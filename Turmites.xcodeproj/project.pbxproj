@@ -1,0 +1,1437 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00CFC4E0960C35B4A5433B75 /* ch04.md in Resources */ = {isa = PBXBuildFile; fileRef = 3161A38E3375DE86196BD067 /* ch04.md */; };
+		091D368E297A738CFBA77BB9 /* Autosave.swift in Sources */ = {isa = PBXBuildFile; fileRef = 864EB6F784F0DF3AE97E46AE /* Autosave.swift */; };
+		0970DB69A848A85B69DFEA4C /* TurmitesQLPreview.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 06EAF25DED36D0F9C1462A78 /* TurmitesQLPreview.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		0CA15948ED78AA7F8D9A47FD /* Presets.json in Resources */ = {isa = PBXBuildFile; fileRef = D4FD5E45C9A6EEAA8E37C615 /* Presets.json */; };
+		0DCB897C9E03BD8720754375 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0246901C51EF5919F31CC7C2 /* PrivacyInfo.xcprivacy */; };
+		0EB46AF72998E545D10FBE43 /* RenderingLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373861F0D8C6C92679E7181B /* RenderingLogicTests.swift */; };
+		14FABAEF00E6977D180E5743 /* help03.md in Resources */ = {isa = PBXBuildFile; fileRef = E5FF816BA6AF2BEE3E94F508 /* help03.md */; };
+		1665383B4518A843602D8682 /* rl-11200-state.turmite in Resources */ = {isa = PBXBuildFile; fileRef = 642A642E5488725C9BCE7904 /* rl-11200-state.turmite */; };
+		19032D6ED2FC2DAE2FB1C26E /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6B52ED4E12DD57806F7FFBF /* Preset.swift */; };
+		1A43F3C269E2A39FD617783A /* ch11.md in Resources */ = {isa = PBXBuildFile; fileRef = E0604B1A09DEA36AC759CDAF /* ch11.md */; };
+		1BD0E73235DEBAEE430B8F10 /* LearnChapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24CB67C78C9623E62F0B8919 /* LearnChapter.swift */; };
+		1ED4737213CCF2941085B099 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21FA788DCF72E3B294ADA16A /* LibraryView.swift */; };
+		221302179BEFD1387C42A163 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21FA788DCF72E3B294ADA16A /* LibraryView.swift */; };
+		26284B2B2719DA4486960404 /* DocumentStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 525CEF1C68B77F8602804EED /* DocumentStateTests.swift */; };
+		2A2AE7D006F7045BCAAFD1E8 /* DocumentNamingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 372148B334F6F2236BD3D90A /* DocumentNamingTests.swift */; };
+		2BCA75CC046AF22868264D27 /* CoarseOverview.swift in Sources */ = {isa = PBXBuildFile; fileRef = A69F61665C38D22755BAF2EC /* CoarseOverview.swift */; };
+		31A61565EF1FDDE7B70E200F /* ExperimentRender.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA295DFFC7594D4BB8E16D7E /* ExperimentRender.swift */; };
+		320AD525B2399971622EC690 /* LearnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C5B21FEDC4CDE76E997C773 /* LearnView.swift */; };
+		34EE6A567C18222B10981DA2 /* TurmitesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAACF578C4E02925C1B8627F /* TurmitesApp.swift */; };
+		36CE667254882A643EC65C39 /* DocumentState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044C445C42320DA9CDF332ED /* DocumentState.swift */; };
+		36F3F66A6E271F818BBAD6F3 /* ch10.md in Resources */ = {isa = PBXBuildFile; fileRef = 5BEEE9AFAF610F98B96FD912 /* ch10.md */; };
+		372CCE955E81F74BBC187A83 /* TransportBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6ED31208AF64030700E3DDE /* TransportBar.swift */; };
+		390A6B8A52B936A47A876B17 /* LearnChapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24CB67C78C9623E62F0B8919 /* LearnChapter.swift */; };
+		3B50E5869F77C840D906363E /* SymbolColourEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A2BA29791242B7DB2BAB1D8 /* SymbolColourEditor.swift */; };
+		3BE6F3FE7756E03C9F489686 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6C5C4ED15636821823A4B403 /* Assets.xcassets */; };
+		3C6B1392C781B6F850F8B978 /* help02.md in Resources */ = {isa = PBXBuildFile; fileRef = 7A58F7216E5975D05CDFAC1E /* help02.md */; };
+		3D26BFD1340ADA10DF5B23F4 /* TurmiteCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2F90CFBA5935D6DCBA3E59D7 /* TurmiteCore */; };
+		3D5AD1439A3A22E741580404 /* LaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74C7F4538F662E5EB86D0F9D /* LaunchTests.swift */; };
+		3D62DDECA6577487E5CFCE81 /* LearnStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D55AF458A1B089CDD1C260A /* LearnStore.swift */; };
+		3F9813DC404FBF861141BCFD /* RuleEditing.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7A162F79D8D01843BA8B0D4 /* RuleEditing.swift */; };
+		41064B67507C52F1C21492FD /* ch09.md in Resources */ = {isa = PBXBuildFile; fileRef = 06598AE88931E65F9E174316 /* ch09.md */; };
+		42675035ACAB96F080C21ECD /* LabSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74466B3AC97CBF81B76E2750 /* LabSession.swift */; };
+		435C91D40A9E701A828D09A5 /* SymbolColourEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A2BA29791242B7DB2BAB1D8 /* SymbolColourEditor.swift */; };
+		461C6CCA96247F6A36D910BC /* SoftwareRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50487FB07C3DA6110221D1D2 /* SoftwareRenderer.swift */; };
+		46EBC9E862634490406BCD22 /* ThumbnailProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDDE37EA0D54DBE2D8C3FEFB /* ThumbnailProvider.swift */; };
+		4865FF4AB1178B54BF81291E /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CCCF8E7B63B74036D742CBB /* CanvasView.swift */; };
+		4AAC812D8C4A6079B9BB4158 /* ch06.md in Resources */ = {isa = PBXBuildFile; fileRef = 6260E87FED3992565FDFFA17 /* ch06.md */; };
+		4E2832833F811C5FFE547F82 /* help01.md in Resources */ = {isa = PBXBuildFile; fileRef = D1A054F1D255E7DD5FD790FB /* help01.md */; };
+		534E454F4202FE04CEAF9867 /* rl-0-state.turmite in Resources */ = {isa = PBXBuildFile; fileRef = 6297EC9BCB07A8833281FF97 /* rl-0-state.turmite */; };
+		54BEAB202FA8093499608A78 /* DocumentState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044C445C42320DA9CDF332ED /* DocumentState.swift */; };
+		553B0B6A59E3262F396BB975 /* ch08.md in Resources */ = {isa = PBXBuildFile; fileRef = A4EC2D510485559F7BB1CA99 /* ch08.md */; };
+		5AE399980AD0BBDB76E26CE8 /* ch07.md in Resources */ = {isa = PBXBuildFile; fileRef = D783B771C15EE1D203F00A6B /* ch07.md */; };
+		5C40A54DA39E68E1A5AB8C80 /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6306C0D24AA01D778061DD66 /* HelpView.swift */; };
+		5CEF16507BBE8E4C240784CC /* ShaderSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F398EA13FC4D0EF40536073 /* ShaderSource.swift */; };
+		5FA03A90014D9EB7DB9CC1AF /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 71C86E38E42A8A0D64210366 /* Localizable.xcstrings */; };
+		603137B422E4BAD98AF09D65 /* help10.md in Resources */ = {isa = PBXBuildFile; fileRef = 860DCD53A48575BE23E4C285 /* help10.md */; };
+		610243E1097A4BFAD526E2DB /* EventLogBook.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCB5B505BD4D8246D2D5ECA3 /* EventLogBook.swift */; };
+		639822E590A194E22ACE619B /* RuleDraftTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA7BAB03555C8843796204B /* RuleDraftTests.swift */; };
+		6519C7400A82397F9A2332BB /* EventLogBook.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCB5B505BD4D8246D2D5ECA3 /* EventLogBook.swift */; };
+		666D4E0F6B8FA71F72864532 /* TurmitesLogic.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D6E2A67767E0D50A05C07FE /* TurmitesLogic.framework */; };
+		68BD938087CE905BAEB6BAA2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7E915371181E0C43C44602A /* ContentView.swift */; };
+		6905E79CD8E7267244D7B54B /* TurmitesQLThumbnail.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2F4460615EC65FB6844D347E /* TurmitesQLThumbnail.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6CCD75E48FE6A43B6EA9356D /* ShaderSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F398EA13FC4D0EF40536073 /* ShaderSource.swift */; };
+		6D618D15CADB66F279AF4D03 /* AutosaveStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DD0928F5CC39D1F05174B33 /* AutosaveStateTests.swift */; };
+		6DDC1DBF5042A4CCB9C80FC4 /* ViewTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89A5824151267BBAE23C8A92 /* ViewTab.swift */; };
+		6F21F68CD25B1F4175906C33 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB6C295BD7C6DE68DDAB914 /* Palette.swift */; };
+		71102896E0EE1B365EE9A21F /* WorldTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = E45EA115FE740D904B9A3EDA /* WorldTab.swift */; };
+		71E238D6273103CB883D5F6D /* ch02.md in Resources */ = {isa = PBXBuildFile; fileRef = 4BA014049E85AA5DDCE9C26A /* ch02.md */; };
+		72006C0BA2FA8B7BD924D3FC /* THIRD_PARTY_NOTICES.md in Resources */ = {isa = PBXBuildFile; fileRef = BF9CD6EA55A73EBE02B1CB0F /* THIRD_PARTY_NOTICES.md */; };
+		72187739FFF6673AA557387F /* SurveySession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77104636E5CA8DCDBA0587D2 /* SurveySession.swift */; };
+		7289CC55BE4CA65F37669CF9 /* help05.md in Resources */ = {isa = PBXBuildFile; fileRef = 69FF236858836EB40653AF9C /* help05.md */; };
+		74E0845115162B0919F18DBF /* SessionRegressionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1614FAC6B1C0DE32E8FAB487 /* SessionRegressionTests.swift */; };
+		7512EC4BC981DA2AF3968D60 /* CoarseOverview.swift in Sources */ = {isa = PBXBuildFile; fileRef = A69F61665C38D22755BAF2EC /* CoarseOverview.swift */; };
+		75937969964C883152347D54 /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6306C0D24AA01D778061DD66 /* HelpView.swift */; };
+		781F47622ABFD00D5B00B0B7 /* TurmiteCore in Frameworks */ = {isa = PBXBuildFile; productRef = E553817D3570730C8B95AA11 /* TurmiteCore */; };
+		78582D36CAEB41BA827633B9 /* ExperimentRender.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA295DFFC7594D4BB8E16D7E /* ExperimentRender.swift */; };
+		7C9CF9F45D5372BC66E837CE /* TurmiteCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9E4828E409B7735738E2720F /* TurmiteCore */; };
+		7CE3DC256EFB92ECB5FBAAA5 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB6C295BD7C6DE68DDAB914 /* Palette.swift */; };
+		8142682EDD3DCB1FA30A3C71 /* SoftwareRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50487FB07C3DA6110221D1D2 /* SoftwareRenderer.swift */; };
+		83C26FBD98D6402B335D7AA1 /* DocumentNaming.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FAF7F1B84F8C59C4D6E42EC /* DocumentNaming.swift */; };
+		8A73C9D19856A2E469699822 /* TurmiteCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1DC956D011A43351B7431308 /* TurmiteCore */; };
+		8B10622FDB6B9DD214E713FF /* LabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A317C2DEBF82988EB8E1DCB /* LabView.swift */; };
+		9162C32B52042776B80C4823 /* AutosaveState.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB76C767E4788D6D1AC3CF2E /* AutosaveState.swift */; };
+		93EF898E8B415CBC10A3701C /* ch05.md in Resources */ = {isa = PBXBuildFile; fileRef = 001CFEFFD92F369E41B7017D /* ch05.md */; };
+		953E51A9D389DB4DD2DB2CCA /* AutosaveState.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB76C767E4788D6D1AC3CF2E /* AutosaveState.swift */; };
+		9543E4283F17772C2602FDAC /* Thumbnailer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 457082FF9760F94F729D37FF /* Thumbnailer.swift */; };
+		984370EA4CDE57907FB89830 /* ch01.md in Resources */ = {isa = PBXBuildFile; fileRef = 3A0EE0906CE80587B7A32F10 /* ch01.md */; };
+		9907AC950BBB060822CA7A22 /* DocumentState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044C445C42320DA9CDF332ED /* DocumentState.swift */; };
+		99360CD60FDD0B98CC99698B /* QuickLookRenderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ABFD85AC0776D264CA68A87 /* QuickLookRenderTests.swift */; };
+		9C593CB93CB71F4578CC3F52 /* MetalGridRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7372E2E1D5AD15D766096F14 /* MetalGridRenderer.swift */; };
+		9C770D3444C387CFA4D37746 /* MeasureTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1F2172CB3E3BEA01225AD9 /* MeasureTab.swift */; };
+		9E07491A8BAE7F5656B08D89 /* SurveyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6365E27D35D24CC9693B1F33 /* SurveyView.swift */; };
+		A2A6C83E7867DBA3CD44B489 /* LogTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19FCE3791715E3937EB68E61 /* LogTab.swift */; };
+		A4A003534CF2FB059AE5DDEC /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CCCF8E7B63B74036D742CBB /* CanvasView.swift */; };
+		A533E54A9E59EA869032D09F /* MetalGridRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7372E2E1D5AD15D766096F14 /* MetalGridRenderer.swift */; };
+		AA1C93328C27A4ABD3F55D00 /* ExperimentRender.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA295DFFC7594D4BB8E16D7E /* ExperimentRender.swift */; };
+		AB8995335CAB016AF29A3EC0 /* Autosave.swift in Sources */ = {isa = PBXBuildFile; fileRef = 864EB6F784F0DF3AE97E46AE /* Autosave.swift */; };
+		ADFC4AA9A118A5D4DDD852BE /* ch03.md in Resources */ = {isa = PBXBuildFile; fileRef = 38F44FFD0A1AD392F5F689CD /* ch03.md */; };
+		AE3C8E5CADDCAE06F2613E1E /* TransportBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6ED31208AF64030700E3DDE /* TransportBar.swift */; };
+		B1BE9DA443B50468A0228378 /* InspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1178F52FF7AF9F3C5BF4457B /* InspectorView.swift */; };
+		B680E318E265557AA32E7940 /* SurveyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6365E27D35D24CC9693B1F33 /* SurveyView.swift */; };
+		B6FF0905E0AA15D6B1576C95 /* TurmiteCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6F7EA3CCFE32D37745CD536F /* TurmiteCore */; };
+		B8DD553CFC88E9427626C90B /* EventLogBookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A416D15972852887ED290B6 /* EventLogBookTests.swift */; };
+		BBD829BF2E9436865A86C4B2 /* LabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A317C2DEBF82988EB8E1DCB /* LabView.swift */; };
+		BD2939D749E8B0B7953B58B6 /* help11.md in Resources */ = {isa = PBXBuildFile; fileRef = 546A89ADA116122C4F75CCA0 /* help11.md */; };
+		BF46A028B8CCC6B2D887B130 /* LearnStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D55AF458A1B089CDD1C260A /* LearnStore.swift */; };
+		C30FA9FCA0D113036BDE8A7A /* TryItRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1511EA9DAD9A69FFADFE30E8 /* TryItRunner.swift */; };
+		C43E4721CF0EEDC930A1D0F0 /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = B544F4F452978C3AEDF0D79F /* AppCommands.swift */; };
+		C45D149E75071507FDAE8AB2 /* help08.md in Resources */ = {isa = PBXBuildFile; fileRef = 3AE152C96C951038F88AB0B9 /* help08.md */; };
+		C6D62BD3E301BFA5D2A616C5 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB6C295BD7C6DE68DDAB914 /* Palette.swift */; };
+		C73D53D22B603D3F51D6E043 /* RuleTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4263280D4BB673A935182DA3 /* RuleTab.swift */; };
+		C7D74063FE41A739B2AC2873 /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6B52ED4E12DD57806F7FFBF /* Preset.swift */; };
+		C8385A8E126F5DCC03CC2890 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 1DE30896871FAAE522416AE1 /* LICENSE */; };
+		CAFFE4F994F13ADA314D19B1 /* WorldTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = E45EA115FE740D904B9A3EDA /* WorldTab.swift */; };
+		CD08B1BA06024AFE3B509A64 /* RuleTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4263280D4BB673A935182DA3 /* RuleTab.swift */; };
+		CDD8421A7A628FD1AF4776B4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7E915371181E0C43C44602A /* ContentView.swift */; };
+		D06FBBEA63DFEB9F24B2273A /* DocumentState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044C445C42320DA9CDF332ED /* DocumentState.swift */; };
+		D0AC1145F687416452875CF5 /* TurmitesLogic.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8D6E2A67767E0D50A05C07FE /* TurmitesLogic.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		D3A01A4ADF6394CC9D3DD45F /* PreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 856CD8914F306766C78BF4F4 /* PreviewProvider.swift */; };
+		D4037119DCA6D365E391609A /* help09.md in Resources */ = {isa = PBXBuildFile; fileRef = FF73F98E77F79AC56DA87C0A /* help09.md */; };
+		D5CC559107A18BF16C75C5FB /* SymbolPaletteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FBED28F9345BDCCBAFC983A /* SymbolPaletteTests.swift */; };
+		DA3C92FBC2E2827189AA8B1B /* InspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1178F52FF7AF9F3C5BF4457B /* InspectorView.swift */; };
+		DB2F10CCF368684430D6FCCE /* help07.md in Resources */ = {isa = PBXBuildFile; fileRef = 5B9D113B86CBCDF4BC339C7D /* help07.md */; };
+		DB787E89398CA8D331720508 /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = B544F4F452978C3AEDF0D79F /* AppCommands.swift */; };
+		DC113BC82A7C9BEDBF32B9BA /* LabSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74466B3AC97CBF81B76E2750 /* LabSession.swift */; };
+		DD0F5B0CC64E2D2A359C2C6D /* MeasureTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1F2172CB3E3BEA01225AD9 /* MeasureTab.swift */; };
+		DD990B6ECF3E2A002A1EB8B4 /* Thumbnailer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 457082FF9760F94F729D37FF /* Thumbnailer.swift */; };
+		DE0D5C6FE3EDB07F7F62D445 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = F57AF04C41D0BB51E9E58BE8 /* Camera.swift */; };
+		DFB9F38A10ECA9AE216E4C81 /* help06.md in Resources */ = {isa = PBXBuildFile; fileRef = D4DF129E623A4577D0932F81 /* help06.md */; };
+		E206ACEAA9335EF052B94D1D /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = F57AF04C41D0BB51E9E58BE8 /* Camera.swift */; };
+		E24D759F7EA9539BA9E450C3 /* ViewTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89A5824151267BBAE23C8A92 /* ViewTab.swift */; };
+		E5F62346C99AD7AFAD9E0E87 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28DE4B120C3C6BEC73FC27C3 /* AppState.swift */; };
+		E69DA17611E1BE753AE3433F /* RuleEditing.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7A162F79D8D01843BA8B0D4 /* RuleEditing.swift */; };
+		E7DBAD060F5ECD184FF00BA2 /* LogTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19FCE3791715E3937EB68E61 /* LogTab.swift */; };
+		E98B8E3940EFB77783DF1917 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28DE4B120C3C6BEC73FC27C3 /* AppState.swift */; };
+		E9920DAD65118AF5814F8AAE /* LearnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C5B21FEDC4CDE76E997C773 /* LearnView.swift */; };
+		ED82B7F97B97A1C5CFC0CCE9 /* help04.md in Resources */ = {isa = PBXBuildFile; fileRef = A1C2D50A716D842CCE1A0EE4 /* help04.md */; };
+		EE905D183E29A6EFE50CE60E /* TryItRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1511EA9DAD9A69FFADFE30E8 /* TryItRunner.swift */; };
+		FA50B1CA170F6EA0A924E9EA /* DocumentNaming.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FAF7F1B84F8C59C4D6E42EC /* DocumentNaming.swift */; };
+		FAD3FD7E6AA66CFECB803BE5 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB6C295BD7C6DE68DDAB914 /* Palette.swift */; };
+		FB52F246C88CA0D6B0F85455 /* SurveySession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77104636E5CA8DCDBA0587D2 /* SurveySession.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3CA6845389E4262DAC15B178 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6CB5BD6F9F4AA498C81CCC1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D846B5FF6A00C904CFD40E2E;
+			remoteInfo = TurmitesLogic;
+		};
+		8D96AA8A124BA93D69CC6CFC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6CB5BD6F9F4AA498C81CCC1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3E642B5A84D701F1EC05CD4D;
+			remoteInfo = Turmites;
+		};
+		B7AFBA087E710001DF951BEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6CB5BD6F9F4AA498C81CCC1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A58B990F00845577CA4EDDF6;
+			remoteInfo = TurmitesQLPreview;
+		};
+		E2559E62F38A87DDC06443AF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6CB5BD6F9F4AA498C81CCC1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6BFA398FD98C8F612B2C7F73;
+			remoteInfo = TurmitesQLThumbnail;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0B0E79348B1F76D8217FEC23 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				D0AC1145F687416452875CF5 /* TurmitesLogic.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB3DCF94019A1B012079E70F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6905E79CD8E7267244D7B54B /* TurmitesQLThumbnail.appex in Embed Foundation Extensions */,
+				0970DB69A848A85B69DFEA4C /* TurmitesQLPreview.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		001CFEFFD92F369E41B7017D /* ch05.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch05.md; sourceTree = "<group>"; };
+		0246901C51EF5919F31CC7C2 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		044C445C42320DA9CDF332ED /* DocumentState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentState.swift; sourceTree = "<group>"; };
+		06598AE88931E65F9E174316 /* ch09.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch09.md; sourceTree = "<group>"; };
+		06EAF25DED36D0F9C1462A78 /* TurmitesQLPreview.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TurmitesQLPreview.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0FB6C295BD7C6DE68DDAB914 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		1178F52FF7AF9F3C5BF4457B /* InspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectorView.swift; sourceTree = "<group>"; };
+		1511EA9DAD9A69FFADFE30E8 /* TryItRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TryItRunner.swift; sourceTree = "<group>"; };
+		1614FAC6B1C0DE32E8FAB487 /* SessionRegressionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRegressionTests.swift; sourceTree = "<group>"; };
+		19FCE3791715E3937EB68E61 /* LogTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogTab.swift; sourceTree = "<group>"; };
+		1DE30896871FAAE522416AE1 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		1F398EA13FC4D0EF40536073 /* ShaderSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShaderSource.swift; sourceTree = "<group>"; };
+		21FA788DCF72E3B294ADA16A /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		24CB67C78C9623E62F0B8919 /* LearnChapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnChapter.swift; sourceTree = "<group>"; };
+		28DE4B120C3C6BEC73FC27C3 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		2A317C2DEBF82988EB8E1DCB /* LabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabView.swift; sourceTree = "<group>"; };
+		2A416D15972852887ED290B6 /* EventLogBookTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLogBookTests.swift; sourceTree = "<group>"; };
+		2DD0928F5CC39D1F05174B33 /* AutosaveStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutosaveStateTests.swift; sourceTree = "<group>"; };
+		2F4460615EC65FB6844D347E /* TurmitesQLThumbnail.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TurmitesQLThumbnail.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3161A38E3375DE86196BD067 /* ch04.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch04.md; sourceTree = "<group>"; };
+		372148B334F6F2236BD3D90A /* DocumentNamingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentNamingTests.swift; sourceTree = "<group>"; };
+		373861F0D8C6C92679E7181B /* RenderingLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderingLogicTests.swift; sourceTree = "<group>"; };
+		38F44FFD0A1AD392F5F689CD /* ch03.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch03.md; sourceTree = "<group>"; };
+		3A0EE0906CE80587B7A32F10 /* ch01.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch01.md; sourceTree = "<group>"; };
+		3AE152C96C951038F88AB0B9 /* help08.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help08.md; sourceTree = "<group>"; };
+		3F1F2172CB3E3BEA01225AD9 /* MeasureTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeasureTab.swift; sourceTree = "<group>"; };
+		4263280D4BB673A935182DA3 /* RuleTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleTab.swift; sourceTree = "<group>"; };
+		44561B1D25427C2F211B7979 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		457082FF9760F94F729D37FF /* Thumbnailer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Thumbnailer.swift; sourceTree = "<group>"; };
+		4BA014049E85AA5DDCE9C26A /* ch02.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch02.md; sourceTree = "<group>"; };
+		4CCCF8E7B63B74036D742CBB /* CanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasView.swift; sourceTree = "<group>"; };
+		4D55AF458A1B089CDD1C260A /* LearnStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnStore.swift; sourceTree = "<group>"; };
+		4E71104FE414A47A932BB617 /* Turmites.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Turmites.entitlements; sourceTree = "<group>"; };
+		50487FB07C3DA6110221D1D2 /* SoftwareRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoftwareRenderer.swift; sourceTree = "<group>"; };
+		525CEF1C68B77F8602804EED /* DocumentStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentStateTests.swift; sourceTree = "<group>"; };
+		546A89ADA116122C4F75CCA0 /* help11.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help11.md; sourceTree = "<group>"; };
+		59AB722284847C848583AB61 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5B9D113B86CBCDF4BC339C7D /* help07.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help07.md; sourceTree = "<group>"; };
+		5BEEE9AFAF610F98B96FD912 /* ch10.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch10.md; sourceTree = "<group>"; };
+		5CA7BAB03555C8843796204B /* RuleDraftTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleDraftTests.swift; sourceTree = "<group>"; };
+		5FBED28F9345BDCCBAFC983A /* SymbolPaletteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymbolPaletteTests.swift; sourceTree = "<group>"; };
+		6260E87FED3992565FDFFA17 /* ch06.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch06.md; sourceTree = "<group>"; };
+		6297EC9BCB07A8833281FF97 /* rl-0-state.turmite */ = {isa = PBXFileReference; path = "rl-0-state.turmite"; sourceTree = "<group>"; };
+		6306C0D24AA01D778061DD66 /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		6365E27D35D24CC9693B1F33 /* SurveyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurveyView.swift; sourceTree = "<group>"; };
+		642A642E5488725C9BCE7904 /* rl-11200-state.turmite */ = {isa = PBXFileReference; path = "rl-11200-state.turmite"; sourceTree = "<group>"; };
+		69FF236858836EB40653AF9C /* help05.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help05.md; sourceTree = "<group>"; };
+		6C5C4ED15636821823A4B403 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6FAF7F1B84F8C59C4D6E42EC /* DocumentNaming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentNaming.swift; sourceTree = "<group>"; };
+		71C86E38E42A8A0D64210366 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		7372E2E1D5AD15D766096F14 /* MetalGridRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalGridRenderer.swift; sourceTree = "<group>"; };
+		74466B3AC97CBF81B76E2750 /* LabSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabSession.swift; sourceTree = "<group>"; };
+		74C7F4538F662E5EB86D0F9D /* LaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchTests.swift; sourceTree = "<group>"; };
+		77104636E5CA8DCDBA0587D2 /* SurveySession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurveySession.swift; sourceTree = "<group>"; };
+		7A58F7216E5975D05CDFAC1E /* help02.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help02.md; sourceTree = "<group>"; };
+		856CD8914F306766C78BF4F4 /* PreviewProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewProvider.swift; sourceTree = "<group>"; };
+		860DCD53A48575BE23E4C285 /* help10.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help10.md; sourceTree = "<group>"; };
+		864EB6F784F0DF3AE97E46AE /* Autosave.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Autosave.swift; sourceTree = "<group>"; };
+		89A5824151267BBAE23C8A92 /* ViewTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewTab.swift; sourceTree = "<group>"; };
+		8C5B21FEDC4CDE76E997C773 /* LearnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnView.swift; sourceTree = "<group>"; };
+		8D6E2A67767E0D50A05C07FE /* TurmitesLogic.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = TurmitesLogic.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		95623E8BA59606847CDF4576 /* TurmiteCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TurmiteCore; path = Packages/TurmiteCore; sourceTree = SOURCE_ROOT; };
+		9A2BA29791242B7DB2BAB1D8 /* SymbolColourEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymbolColourEditor.swift; sourceTree = "<group>"; };
+		9ABFD85AC0776D264CA68A87 /* QuickLookRenderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickLookRenderTests.swift; sourceTree = "<group>"; };
+		A1C2D50A716D842CCE1A0EE4 /* help04.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help04.md; sourceTree = "<group>"; };
+		A4EC2D510485559F7BB1CA99 /* ch08.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch08.md; sourceTree = "<group>"; };
+		A69F61665C38D22755BAF2EC /* CoarseOverview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoarseOverview.swift; sourceTree = "<group>"; };
+		A7E915371181E0C43C44602A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B544F4F452978C3AEDF0D79F /* AppCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCommands.swift; sourceTree = "<group>"; };
+		B6B52ED4E12DD57806F7FFBF /* Preset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preset.swift; sourceTree = "<group>"; };
+		BAACF578C4E02925C1B8627F /* TurmitesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TurmitesApp.swift; sourceTree = "<group>"; };
+		BF9CD6EA55A73EBE02B1CB0F /* THIRD_PARTY_NOTICES.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = THIRD_PARTY_NOTICES.md; sourceTree = "<group>"; };
+		C52DBAC4928CA924C97E3CAD /* TurmitesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TurmitesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C7A162F79D8D01843BA8B0D4 /* RuleEditing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleEditing.swift; sourceTree = "<group>"; };
+		CA295DFFC7594D4BB8E16D7E /* ExperimentRender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExperimentRender.swift; sourceTree = "<group>"; };
+		CCB5B505BD4D8246D2D5ECA3 /* EventLogBook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLogBook.swift; sourceTree = "<group>"; };
+		D184738BB0D2BD4F9F1BD490 /* Turmites.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Turmites.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1A054F1D255E7DD5FD790FB /* help01.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help01.md; sourceTree = "<group>"; };
+		D4DF129E623A4577D0932F81 /* help06.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help06.md; sourceTree = "<group>"; };
+		D4FD5E45C9A6EEAA8E37C615 /* Presets.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Presets.json; sourceTree = "<group>"; };
+		D783B771C15EE1D203F00A6B /* ch07.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch07.md; sourceTree = "<group>"; };
+		D8BB792283DC3ADE6B704C7A /* TurmitesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TurmitesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB53B1647A45F18DFE1004AD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E0604B1A09DEA36AC759CDAF /* ch11.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ch11.md; sourceTree = "<group>"; };
+		E45EA115FE740D904B9A3EDA /* WorldTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldTab.swift; sourceTree = "<group>"; };
+		E5FF816BA6AF2BEE3E94F508 /* help03.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help03.md; sourceTree = "<group>"; };
+		E6ED31208AF64030700E3DDE /* TransportBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportBar.swift; sourceTree = "<group>"; };
+		EB76C767E4788D6D1AC3CF2E /* AutosaveState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutosaveState.swift; sourceTree = "<group>"; };
+		EDDE37EA0D54DBE2D8C3FEFB /* ThumbnailProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailProvider.swift; sourceTree = "<group>"; };
+		F57AF04C41D0BB51E9E58BE8 /* Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
+		FF73F98E77F79AC56DA87C0A /* help09.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = help09.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0D55381899C45F7E723AE6E2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C9CF9F45D5372BC66E837CE /* TurmiteCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5D503F33AF359B72A4E70019 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				781F47622ABFD00D5B00B0B7 /* TurmiteCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A5AD6BC0A5B7976CB7D784F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				666D4E0F6B8FA71F72864532 /* TurmitesLogic.framework in Frameworks */,
+				8A73C9D19856A2E469699822 /* TurmiteCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EA65F75B0B371CB04088D0E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D26BFD1340ADA10DF5B23F4 /* TurmiteCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		79B857A7FE53F4A183EAE90C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6FF0905E0AA15D6B1576C95 /* TurmiteCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E18E422A7A9D5456F446806 /* Thumbnail */ = {
+			isa = PBXGroup;
+			children = (
+				59AB722284847C848583AB61 /* Info.plist */,
+				EDDE37EA0D54DBE2D8C3FEFB /* ThumbnailProvider.swift */,
+			);
+			path = Thumbnail;
+			sourceTree = "<group>";
+		};
+		14B0F1F5177EB86148E9327C /* Learn */ = {
+			isa = PBXGroup;
+			children = (
+				3A0EE0906CE80587B7A32F10 /* ch01.md */,
+				4BA014049E85AA5DDCE9C26A /* ch02.md */,
+				38F44FFD0A1AD392F5F689CD /* ch03.md */,
+				3161A38E3375DE86196BD067 /* ch04.md */,
+				001CFEFFD92F369E41B7017D /* ch05.md */,
+				6260E87FED3992565FDFFA17 /* ch06.md */,
+				D783B771C15EE1D203F00A6B /* ch07.md */,
+				A4EC2D510485559F7BB1CA99 /* ch08.md */,
+				06598AE88931E65F9E174316 /* ch09.md */,
+				5BEEE9AFAF610F98B96FD912 /* ch10.md */,
+				E0604B1A09DEA36AC759CDAF /* ch11.md */,
+			);
+			path = Learn;
+			sourceTree = "<group>";
+		};
+		1ADD8D2ECDEE17D40C69CA7D /* Lab */ = {
+			isa = PBXGroup;
+			children = (
+				CCB5B505BD4D8246D2D5ECA3 /* EventLogBook.swift */,
+				1178F52FF7AF9F3C5BF4457B /* InspectorView.swift */,
+				74466B3AC97CBF81B76E2750 /* LabSession.swift */,
+				2A317C2DEBF82988EB8E1DCB /* LabView.swift */,
+				19FCE3791715E3937EB68E61 /* LogTab.swift */,
+				3F1F2172CB3E3BEA01225AD9 /* MeasureTab.swift */,
+				C7A162F79D8D01843BA8B0D4 /* RuleEditing.swift */,
+				4263280D4BB673A935182DA3 /* RuleTab.swift */,
+				9A2BA29791242B7DB2BAB1D8 /* SymbolColourEditor.swift */,
+				E6ED31208AF64030700E3DDE /* TransportBar.swift */,
+				89A5824151267BBAE23C8A92 /* ViewTab.swift */,
+				E45EA115FE740D904B9A3EDA /* WorldTab.swift */,
+			);
+			path = Lab;
+			sourceTree = "<group>";
+		};
+		1CEE48BC914C65AF1CD6D465 /* Help */ = {
+			isa = PBXGroup;
+			children = (
+				D1A054F1D255E7DD5FD790FB /* help01.md */,
+				7A58F7216E5975D05CDFAC1E /* help02.md */,
+				E5FF816BA6AF2BEE3E94F508 /* help03.md */,
+				A1C2D50A716D842CCE1A0EE4 /* help04.md */,
+				69FF236858836EB40653AF9C /* help05.md */,
+				D4DF129E623A4577D0932F81 /* help06.md */,
+				5B9D113B86CBCDF4BC339C7D /* help07.md */,
+				3AE152C96C951038F88AB0B9 /* help08.md */,
+				FF73F98E77F79AC56DA87C0A /* help09.md */,
+				860DCD53A48575BE23E4C285 /* help10.md */,
+				546A89ADA116122C4F75CCA0 /* help11.md */,
+			);
+			path = Help;
+			sourceTree = "<group>";
+		};
+		2B2D3607280B90C97978D152 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				21FA788DCF72E3B294ADA16A /* LibraryView.swift */,
+				B6B52ED4E12DD57806F7FFBF /* Preset.swift */,
+				457082FF9760F94F729D37FF /* Thumbnailer.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		2BACC840B39CB37BEDDA0B57 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				044C445C42320DA9CDF332ED /* DocumentState.swift */,
+				CA295DFFC7594D4BB8E16D7E /* ExperimentRender.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		5088ECCEF095CCF4223FE735 /* Turmites */ = {
+			isa = PBXGroup;
+			children = (
+				6C5C4ED15636821823A4B403 /* Assets.xcassets */,
+				DB53B1647A45F18DFE1004AD /* Info.plist */,
+				71C86E38E42A8A0D64210366 /* Localizable.xcstrings */,
+				0246901C51EF5919F31CC7C2 /* PrivacyInfo.xcprivacy */,
+				4E71104FE414A47A932BB617 /* Turmites.entitlements */,
+				98D1C790AC1DC7105C34DF54 /* App */,
+				76A59E8CD9EE60F7BF855AB6 /* Help */,
+				1ADD8D2ECDEE17D40C69CA7D /* Lab */,
+				678F02CE964A86BAB5709C4C /* Learn */,
+				2B2D3607280B90C97978D152 /* Library */,
+				82AAFF44E20E37C0E72F8C69 /* Rendering */,
+				7A52DEB36A2F7C0C9E80CFD3 /* Resources */,
+				A4CA829E1DBB3DA7A863037B /* Survey */,
+			);
+			path = Turmites;
+			sourceTree = "<group>";
+		};
+		5DD2B223E78C7FA36419B261 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D184738BB0D2BD4F9F1BD490 /* Turmites.app */,
+				8D6E2A67767E0D50A05C07FE /* TurmitesLogic.framework */,
+				06EAF25DED36D0F9C1462A78 /* TurmitesQLPreview.appex */,
+				2F4460615EC65FB6844D347E /* TurmitesQLThumbnail.appex */,
+				C52DBAC4928CA924C97E3CAD /* TurmitesTests.xctest */,
+				D8BB792283DC3ADE6B704C7A /* TurmitesUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		678F02CE964A86BAB5709C4C /* Learn */ = {
+			isa = PBXGroup;
+			children = (
+				24CB67C78C9623E62F0B8919 /* LearnChapter.swift */,
+				4D55AF458A1B089CDD1C260A /* LearnStore.swift */,
+				8C5B21FEDC4CDE76E997C773 /* LearnView.swift */,
+				1511EA9DAD9A69FFADFE30E8 /* TryItRunner.swift */,
+			);
+			path = Learn;
+			sourceTree = "<group>";
+		};
+		76A59E8CD9EE60F7BF855AB6 /* Help */ = {
+			isa = PBXGroup;
+			children = (
+				6306C0D24AA01D778061DD66 /* HelpView.swift */,
+			);
+			path = Help;
+			sourceTree = "<group>";
+		};
+		773CE60925E16ACFF98B1DCF /* TurmitesTests */ = {
+			isa = PBXGroup;
+			children = (
+				2DD0928F5CC39D1F05174B33 /* AutosaveStateTests.swift */,
+				372148B334F6F2236BD3D90A /* DocumentNamingTests.swift */,
+				525CEF1C68B77F8602804EED /* DocumentStateTests.swift */,
+				2A416D15972852887ED290B6 /* EventLogBookTests.swift */,
+				9ABFD85AC0776D264CA68A87 /* QuickLookRenderTests.swift */,
+				373861F0D8C6C92679E7181B /* RenderingLogicTests.swift */,
+				5CA7BAB03555C8843796204B /* RuleDraftTests.swift */,
+				1614FAC6B1C0DE32E8FAB487 /* SessionRegressionTests.swift */,
+				5FBED28F9345BDCCBAFC983A /* SymbolPaletteTests.swift */,
+			);
+			path = TurmitesTests;
+			sourceTree = "<group>";
+		};
+		7A52DEB36A2F7C0C9E80CFD3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D4FD5E45C9A6EEAA8E37C615 /* Presets.json */,
+				1CEE48BC914C65AF1CD6D465 /* Help */,
+				14B0F1F5177EB86148E9327C /* Learn */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		82AAFF44E20E37C0E72F8C69 /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				F57AF04C41D0BB51E9E58BE8 /* Camera.swift */,
+				4CCCF8E7B63B74036D742CBB /* CanvasView.swift */,
+				A69F61665C38D22755BAF2EC /* CoarseOverview.swift */,
+				7372E2E1D5AD15D766096F14 /* MetalGridRenderer.swift */,
+				0FB6C295BD7C6DE68DDAB914 /* Palette.swift */,
+				1F398EA13FC4D0EF40536073 /* ShaderSource.swift */,
+				50487FB07C3DA6110221D1D2 /* SoftwareRenderer.swift */,
+			);
+			path = Rendering;
+			sourceTree = "<group>";
+		};
+		98D1C790AC1DC7105C34DF54 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B544F4F452978C3AEDF0D79F /* AppCommands.swift */,
+				28DE4B120C3C6BEC73FC27C3 /* AppState.swift */,
+				864EB6F784F0DF3AE97E46AE /* Autosave.swift */,
+				EB76C767E4788D6D1AC3CF2E /* AutosaveState.swift */,
+				A7E915371181E0C43C44602A /* ContentView.swift */,
+				6FAF7F1B84F8C59C4D6E42EC /* DocumentNaming.swift */,
+				BAACF578C4E02925C1B8627F /* TurmitesApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A4CA829E1DBB3DA7A863037B /* Survey */ = {
+			isa = PBXGroup;
+			children = (
+				77104636E5CA8DCDBA0587D2 /* SurveySession.swift */,
+				6365E27D35D24CC9693B1F33 /* SurveyView.swift */,
+			);
+			path = Survey;
+			sourceTree = "<group>";
+		};
+		A8A123508AB9323EC8781E20 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				95623E8BA59606847CDF4576 /* TurmiteCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		AE1660D731B4306889D129DE /* TurmitesQuickLook */ = {
+			isa = PBXGroup;
+			children = (
+				ECBE85D35C40245CCDBA3F4A /* Preview */,
+				2BACC840B39CB37BEDDA0B57 /* Shared */,
+				0E18E422A7A9D5456F446806 /* Thumbnail */,
+			);
+			path = TurmitesQuickLook;
+			sourceTree = "<group>";
+		};
+		B7752480D3E709FFD6C4A73B /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				6297EC9BCB07A8833281FF97 /* rl-0-state.turmite */,
+				642A642E5488725C9BCE7904 /* rl-11200-state.turmite */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+		D7DA9A5CEFCACD30DD2E771F /* TurmitesUITests */ = {
+			isa = PBXGroup;
+			children = (
+				74C7F4538F662E5EB86D0F9D /* LaunchTests.swift */,
+				B7752480D3E709FFD6C4A73B /* Fixtures */,
+			);
+			path = TurmitesUITests;
+			sourceTree = "<group>";
+		};
+		D7E5674E099C272287512D4D = {
+			isa = PBXGroup;
+			children = (
+				1DE30896871FAAE522416AE1 /* LICENSE */,
+				BF9CD6EA55A73EBE02B1CB0F /* THIRD_PARTY_NOTICES.md */,
+				A8A123508AB9323EC8781E20 /* Packages */,
+				5088ECCEF095CCF4223FE735 /* Turmites */,
+				AE1660D731B4306889D129DE /* TurmitesQuickLook */,
+				773CE60925E16ACFF98B1DCF /* TurmitesTests */,
+				D7DA9A5CEFCACD30DD2E771F /* TurmitesUITests */,
+				5DD2B223E78C7FA36419B261 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ECBE85D35C40245CCDBA3F4A /* Preview */ = {
+			isa = PBXGroup;
+			children = (
+				44561B1D25427C2F211B7979 /* Info.plist */,
+				856CD8914F306766C78BF4F4 /* PreviewProvider.swift */,
+			);
+			path = Preview;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3E642B5A84D701F1EC05CD4D /* Turmites */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84DEC87ED74F522E633B79D1 /* Build configuration list for PBXNativeTarget "Turmites" */;
+			buildPhases = (
+				07B5CAFE925160D20763BF75 /* Sources */,
+				CF9462AA04BF66015836D835 /* Resources */,
+				0D55381899C45F7E723AE6E2 /* Frameworks */,
+				CB3DCF94019A1B012079E70F /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CE5BDDE5A2A8DE853ED1524E /* PBXTargetDependency */,
+				7487B7CE6F0BCF01A03C7DB1 /* PBXTargetDependency */,
+			);
+			name = Turmites;
+			packageProductDependencies = (
+				9E4828E409B7735738E2720F /* TurmiteCore */,
+			);
+			productName = Turmites;
+			productReference = D184738BB0D2BD4F9F1BD490 /* Turmites.app */;
+			productType = "com.apple.product-type.application";
+		};
+		69BCD0577DA1A2F998A48E98 /* TurmitesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4EDFC150B5FCD6EFB71608A1 /* Build configuration list for PBXNativeTarget "TurmitesUITests" */;
+			buildPhases = (
+				89184E8F73C8DE4315F47FC1 /* Sources */,
+				EEA68032ACB3274FEF621F3D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99CBC1E487AB54077308719C /* PBXTargetDependency */,
+			);
+			name = TurmitesUITests;
+			packageProductDependencies = (
+			);
+			productName = TurmitesUITests;
+			productReference = D8BB792283DC3ADE6B704C7A /* TurmitesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6BFA398FD98C8F612B2C7F73 /* TurmitesQLThumbnail */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E0874FDF9F79A7171CB93A7 /* Build configuration list for PBXNativeTarget "TurmitesQLThumbnail" */;
+			buildPhases = (
+				E6FE9F5A63B004EEC5C3F4ED /* Sources */,
+				6EA65F75B0B371CB04088D0E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TurmitesQLThumbnail;
+			packageProductDependencies = (
+				2F90CFBA5935D6DCBA3E59D7 /* TurmiteCore */,
+			);
+			productName = TurmitesQLThumbnail;
+			productReference = 2F4460615EC65FB6844D347E /* TurmitesQLThumbnail.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A26F0453C814663C68700EB8 /* TurmitesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49FD4B295C17D67D8FE666D0 /* Build configuration list for PBXNativeTarget "TurmitesTests" */;
+			buildPhases = (
+				058C3D247F7C91F9C3311C68 /* Sources */,
+				6A5AD6BC0A5B7976CB7D784F /* Frameworks */,
+				0B0E79348B1F76D8217FEC23 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				509320D3280363DC9BC88573 /* PBXTargetDependency */,
+			);
+			name = TurmitesTests;
+			packageProductDependencies = (
+				1DC956D011A43351B7431308 /* TurmiteCore */,
+			);
+			productName = TurmitesTests;
+			productReference = C52DBAC4928CA924C97E3CAD /* TurmitesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A58B990F00845577CA4EDDF6 /* TurmitesQLPreview */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C89D0FD38C3CEBFFDB44F91 /* Build configuration list for PBXNativeTarget "TurmitesQLPreview" */;
+			buildPhases = (
+				75FBEB757B7589839E20DF04 /* Sources */,
+				5D503F33AF359B72A4E70019 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TurmitesQLPreview;
+			packageProductDependencies = (
+				E553817D3570730C8B95AA11 /* TurmiteCore */,
+			);
+			productName = TurmitesQLPreview;
+			productReference = 06EAF25DED36D0F9C1462A78 /* TurmitesQLPreview.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		D846B5FF6A00C904CFD40E2E /* TurmitesLogic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B50BD2E56D286BDABE508CA6 /* Build configuration list for PBXNativeTarget "TurmitesLogic" */;
+			buildPhases = (
+				D11E8A3E64DB4B2296EB2C8A /* Sources */,
+				79B857A7FE53F4A183EAE90C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TurmitesLogic;
+			packageProductDependencies = (
+				6F7EA3CCFE32D37745CD536F /* TurmiteCore */,
+			);
+			productName = TurmitesLogic;
+			productReference = 8D6E2A67767E0D50A05C07FE /* TurmitesLogic.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6CB5BD6F9F4AA498C81CCC1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					69BCD0577DA1A2F998A48E98 = {
+						TestTargetID = 3E642B5A84D701F1EC05CD4D;
+					};
+				};
+			};
+			buildConfigurationList = 4B85A70B7DFDBE07C2BB2495 /* Build configuration list for PBXProject "Turmites" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D7E5674E099C272287512D4D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				F6EFECF5757914A7AF1B9DCE /* XCLocalSwiftPackageReference "Packages/TurmiteCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5DD2B223E78C7FA36419B261 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3E642B5A84D701F1EC05CD4D /* Turmites */,
+				6BFA398FD98C8F612B2C7F73 /* TurmitesQLThumbnail */,
+				A58B990F00845577CA4EDDF6 /* TurmitesQLPreview */,
+				D846B5FF6A00C904CFD40E2E /* TurmitesLogic */,
+				A26F0453C814663C68700EB8 /* TurmitesTests */,
+				69BCD0577DA1A2F998A48E98 /* TurmitesUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CF9462AA04BF66015836D835 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BE6F3FE7756E03C9F489686 /* Assets.xcassets in Resources */,
+				C8385A8E126F5DCC03CC2890 /* LICENSE in Resources */,
+				5FA03A90014D9EB7DB9CC1AF /* Localizable.xcstrings in Resources */,
+				0CA15948ED78AA7F8D9A47FD /* Presets.json in Resources */,
+				0DCB897C9E03BD8720754375 /* PrivacyInfo.xcprivacy in Resources */,
+				72006C0BA2FA8B7BD924D3FC /* THIRD_PARTY_NOTICES.md in Resources */,
+				984370EA4CDE57907FB89830 /* ch01.md in Resources */,
+				71E238D6273103CB883D5F6D /* ch02.md in Resources */,
+				ADFC4AA9A118A5D4DDD852BE /* ch03.md in Resources */,
+				00CFC4E0960C35B4A5433B75 /* ch04.md in Resources */,
+				93EF898E8B415CBC10A3701C /* ch05.md in Resources */,
+				4AAC812D8C4A6079B9BB4158 /* ch06.md in Resources */,
+				5AE399980AD0BBDB76E26CE8 /* ch07.md in Resources */,
+				553B0B6A59E3262F396BB975 /* ch08.md in Resources */,
+				41064B67507C52F1C21492FD /* ch09.md in Resources */,
+				36F3F66A6E271F818BBAD6F3 /* ch10.md in Resources */,
+				1A43F3C269E2A39FD617783A /* ch11.md in Resources */,
+				4E2832833F811C5FFE547F82 /* help01.md in Resources */,
+				3C6B1392C781B6F850F8B978 /* help02.md in Resources */,
+				14FABAEF00E6977D180E5743 /* help03.md in Resources */,
+				ED82B7F97B97A1C5CFC0CCE9 /* help04.md in Resources */,
+				7289CC55BE4CA65F37669CF9 /* help05.md in Resources */,
+				DFB9F38A10ECA9AE216E4C81 /* help06.md in Resources */,
+				DB2F10CCF368684430D6FCCE /* help07.md in Resources */,
+				C45D149E75071507FDAE8AB2 /* help08.md in Resources */,
+				D4037119DCA6D365E391609A /* help09.md in Resources */,
+				603137B422E4BAD98AF09D65 /* help10.md in Resources */,
+				BD2939D749E8B0B7953B58B6 /* help11.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEA68032ACB3274FEF621F3D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				534E454F4202FE04CEAF9867 /* rl-0-state.turmite in Resources */,
+				1665383B4518A843602D8682 /* rl-11200-state.turmite in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		058C3D247F7C91F9C3311C68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D618D15CADB66F279AF4D03 /* AutosaveStateTests.swift in Sources */,
+				2A2AE7D006F7045BCAAFD1E8 /* DocumentNamingTests.swift in Sources */,
+				26284B2B2719DA4486960404 /* DocumentStateTests.swift in Sources */,
+				B8DD553CFC88E9427626C90B /* EventLogBookTests.swift in Sources */,
+				99360CD60FDD0B98CC99698B /* QuickLookRenderTests.swift in Sources */,
+				0EB46AF72998E545D10FBE43 /* RenderingLogicTests.swift in Sources */,
+				639822E590A194E22ACE619B /* RuleDraftTests.swift in Sources */,
+				74E0845115162B0919F18DBF /* SessionRegressionTests.swift in Sources */,
+				D5CC559107A18BF16C75C5FB /* SymbolPaletteTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		07B5CAFE925160D20763BF75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C43E4721CF0EEDC930A1D0F0 /* AppCommands.swift in Sources */,
+				E5F62346C99AD7AFAD9E0E87 /* AppState.swift in Sources */,
+				091D368E297A738CFBA77BB9 /* Autosave.swift in Sources */,
+				9162C32B52042776B80C4823 /* AutosaveState.swift in Sources */,
+				DE0D5C6FE3EDB07F7F62D445 /* Camera.swift in Sources */,
+				A4A003534CF2FB059AE5DDEC /* CanvasView.swift in Sources */,
+				2BCA75CC046AF22868264D27 /* CoarseOverview.swift in Sources */,
+				CDD8421A7A628FD1AF4776B4 /* ContentView.swift in Sources */,
+				83C26FBD98D6402B335D7AA1 /* DocumentNaming.swift in Sources */,
+				36CE667254882A643EC65C39 /* DocumentState.swift in Sources */,
+				6519C7400A82397F9A2332BB /* EventLogBook.swift in Sources */,
+				75937969964C883152347D54 /* HelpView.swift in Sources */,
+				B1BE9DA443B50468A0228378 /* InspectorView.swift in Sources */,
+				DC113BC82A7C9BEDBF32B9BA /* LabSession.swift in Sources */,
+				BBD829BF2E9436865A86C4B2 /* LabView.swift in Sources */,
+				390A6B8A52B936A47A876B17 /* LearnChapter.swift in Sources */,
+				3D62DDECA6577487E5CFCE81 /* LearnStore.swift in Sources */,
+				320AD525B2399971622EC690 /* LearnView.swift in Sources */,
+				1ED4737213CCF2941085B099 /* LibraryView.swift in Sources */,
+				A2A6C83E7867DBA3CD44B489 /* LogTab.swift in Sources */,
+				9C770D3444C387CFA4D37746 /* MeasureTab.swift in Sources */,
+				9C593CB93CB71F4578CC3F52 /* MetalGridRenderer.swift in Sources */,
+				FAD3FD7E6AA66CFECB803BE5 /* Palette.swift in Sources */,
+				19032D6ED2FC2DAE2FB1C26E /* Preset.swift in Sources */,
+				3F9813DC404FBF861141BCFD /* RuleEditing.swift in Sources */,
+				C73D53D22B603D3F51D6E043 /* RuleTab.swift in Sources */,
+				5CEF16507BBE8E4C240784CC /* ShaderSource.swift in Sources */,
+				461C6CCA96247F6A36D910BC /* SoftwareRenderer.swift in Sources */,
+				72187739FFF6673AA557387F /* SurveySession.swift in Sources */,
+				9E07491A8BAE7F5656B08D89 /* SurveyView.swift in Sources */,
+				435C91D40A9E701A828D09A5 /* SymbolColourEditor.swift in Sources */,
+				9543E4283F17772C2602FDAC /* Thumbnailer.swift in Sources */,
+				AE3C8E5CADDCAE06F2613E1E /* TransportBar.swift in Sources */,
+				C30FA9FCA0D113036BDE8A7A /* TryItRunner.swift in Sources */,
+				34EE6A567C18222B10981DA2 /* TurmitesApp.swift in Sources */,
+				E24D759F7EA9539BA9E450C3 /* ViewTab.swift in Sources */,
+				CAFFE4F994F13ADA314D19B1 /* WorldTab.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		75FBEB757B7589839E20DF04 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9907AC950BBB060822CA7A22 /* DocumentState.swift in Sources */,
+				AA1C93328C27A4ABD3F55D00 /* ExperimentRender.swift in Sources */,
+				C6D62BD3E301BFA5D2A616C5 /* Palette.swift in Sources */,
+				D3A01A4ADF6394CC9D3DD45F /* PreviewProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89184E8F73C8DE4315F47FC1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D5AD1439A3A22E741580404 /* LaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D11E8A3E64DB4B2296EB2C8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB787E89398CA8D331720508 /* AppCommands.swift in Sources */,
+				E98B8E3940EFB77783DF1917 /* AppState.swift in Sources */,
+				AB8995335CAB016AF29A3EC0 /* Autosave.swift in Sources */,
+				953E51A9D389DB4DD2DB2CCA /* AutosaveState.swift in Sources */,
+				E206ACEAA9335EF052B94D1D /* Camera.swift in Sources */,
+				4865FF4AB1178B54BF81291E /* CanvasView.swift in Sources */,
+				7512EC4BC981DA2AF3968D60 /* CoarseOverview.swift in Sources */,
+				68BD938087CE905BAEB6BAA2 /* ContentView.swift in Sources */,
+				FA50B1CA170F6EA0A924E9EA /* DocumentNaming.swift in Sources */,
+				D06FBBEA63DFEB9F24B2273A /* DocumentState.swift in Sources */,
+				610243E1097A4BFAD526E2DB /* EventLogBook.swift in Sources */,
+				31A61565EF1FDDE7B70E200F /* ExperimentRender.swift in Sources */,
+				5C40A54DA39E68E1A5AB8C80 /* HelpView.swift in Sources */,
+				DA3C92FBC2E2827189AA8B1B /* InspectorView.swift in Sources */,
+				42675035ACAB96F080C21ECD /* LabSession.swift in Sources */,
+				8B10622FDB6B9DD214E713FF /* LabView.swift in Sources */,
+				1BD0E73235DEBAEE430B8F10 /* LearnChapter.swift in Sources */,
+				BF46A028B8CCC6B2D887B130 /* LearnStore.swift in Sources */,
+				E9920DAD65118AF5814F8AAE /* LearnView.swift in Sources */,
+				221302179BEFD1387C42A163 /* LibraryView.swift in Sources */,
+				E7DBAD060F5ECD184FF00BA2 /* LogTab.swift in Sources */,
+				DD0F5B0CC64E2D2A359C2C6D /* MeasureTab.swift in Sources */,
+				A533E54A9E59EA869032D09F /* MetalGridRenderer.swift in Sources */,
+				7CE3DC256EFB92ECB5FBAAA5 /* Palette.swift in Sources */,
+				C7D74063FE41A739B2AC2873 /* Preset.swift in Sources */,
+				E69DA17611E1BE753AE3433F /* RuleEditing.swift in Sources */,
+				CD08B1BA06024AFE3B509A64 /* RuleTab.swift in Sources */,
+				6CCD75E48FE6A43B6EA9356D /* ShaderSource.swift in Sources */,
+				8142682EDD3DCB1FA30A3C71 /* SoftwareRenderer.swift in Sources */,
+				FB52F246C88CA0D6B0F85455 /* SurveySession.swift in Sources */,
+				B680E318E265557AA32E7940 /* SurveyView.swift in Sources */,
+				3B50E5869F77C840D906363E /* SymbolColourEditor.swift in Sources */,
+				DD990B6ECF3E2A002A1EB8B4 /* Thumbnailer.swift in Sources */,
+				372CCE955E81F74BBC187A83 /* TransportBar.swift in Sources */,
+				EE905D183E29A6EFE50CE60E /* TryItRunner.swift in Sources */,
+				6DDC1DBF5042A4CCB9C80FC4 /* ViewTab.swift in Sources */,
+				71102896E0EE1B365EE9A21F /* WorldTab.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6FE9F5A63B004EEC5C3F4ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54BEAB202FA8093499608A78 /* DocumentState.swift in Sources */,
+				78582D36CAEB41BA827633B9 /* ExperimentRender.swift in Sources */,
+				6F21F68CD25B1F4175906C33 /* Palette.swift in Sources */,
+				46EBC9E862634490406BCD22 /* ThumbnailProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		509320D3280363DC9BC88573 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D846B5FF6A00C904CFD40E2E /* TurmitesLogic */;
+			targetProxy = 3CA6845389E4262DAC15B178 /* PBXContainerItemProxy */;
+		};
+		7487B7CE6F0BCF01A03C7DB1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A58B990F00845577CA4EDDF6 /* TurmitesQLPreview */;
+			targetProxy = B7AFBA087E710001DF951BEE /* PBXContainerItemProxy */;
+		};
+		99CBC1E487AB54077308719C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3E642B5A84D701F1EC05CD4D /* Turmites */;
+			targetProxy = 8D96AA8A124BA93D69CC6CFC /* PBXContainerItemProxy */;
+		};
+		CE5BDDE5A2A8DE853ED1524E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6BFA398FD98C8F612B2C7F73 /* TurmitesQLThumbnail */;
+			targetProxy = E2559E62F38A87DDC06443AF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0112D21F824EE0AB72382AD6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Turmites/Turmites.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Turmites/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites;
+				PRODUCT_NAME = Turmites;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		106D1059FCFF844D72C7614C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		232C37EF00B7AE77ADB1B242 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TurmitesQuickLook/QuickLook.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TurmitesQuickLook/Thumbnail/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.qlthumbnail;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		24E599CB7AB496FA826BC59B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		2AC2F760600D29ABD3909592 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Turmites/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.logic;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		3178CBEC825EC9896F183CE2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Turmites/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.logic;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		4BD2C6662A47B88B0860914F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TurmitesQuickLook/QuickLook.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TurmitesQuickLook/Preview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.qlpreview;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		4CF4C75C581174F0377C7A7E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.uitests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = Turmites;
+			};
+			name = Debug;
+		};
+		75514226B059326EFB499BFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 9;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.8.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A0F87452E460C6220EC26D0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 9;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.8.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BE0A1AC2D7EE6F2B166A692D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TurmitesQuickLook/QuickLook.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TurmitesQuickLook/Thumbnail/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.qlthumbnail;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		C7BB15080B1862B688AA3854 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.uitests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = Turmites;
+			};
+			name = Release;
+		};
+		E6B7598033F9238D3D580FA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TurmitesQuickLook/QuickLook.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TurmitesQuickLook/Preview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites.qlpreview;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		F4BB32A3A73C1D554BA6143B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Turmites/Turmites.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Turmites/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liamwelsh.turmites;
+				PRODUCT_NAME = Turmites;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3C89D0FD38C3CEBFFDB44F91 /* Build configuration list for PBXNativeTarget "TurmitesQLPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BD2C6662A47B88B0860914F /* Debug */,
+				E6B7598033F9238D3D580FA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		49FD4B295C17D67D8FE666D0 /* Build configuration list for PBXNativeTarget "TurmitesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24E599CB7AB496FA826BC59B /* Debug */,
+				106D1059FCFF844D72C7614C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4B85A70B7DFDBE07C2BB2495 /* Build configuration list for PBXProject "Turmites" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0F87452E460C6220EC26D0C /* Debug */,
+				75514226B059326EFB499BFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4EDFC150B5FCD6EFB71608A1 /* Build configuration list for PBXNativeTarget "TurmitesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CF4C75C581174F0377C7A7E /* Debug */,
+				C7BB15080B1862B688AA3854 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6E0874FDF9F79A7171CB93A7 /* Build configuration list for PBXNativeTarget "TurmitesQLThumbnail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				232C37EF00B7AE77ADB1B242 /* Debug */,
+				BE0A1AC2D7EE6F2B166A692D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		84DEC87ED74F522E633B79D1 /* Build configuration list for PBXNativeTarget "Turmites" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0112D21F824EE0AB72382AD6 /* Debug */,
+				F4BB32A3A73C1D554BA6143B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B50BD2E56D286BDABE508CA6 /* Build configuration list for PBXNativeTarget "TurmitesLogic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AC2F760600D29ABD3909592 /* Debug */,
+				3178CBEC825EC9896F183CE2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		F6EFECF5757914A7AF1B9DCE /* XCLocalSwiftPackageReference "Packages/TurmiteCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TurmiteCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1DC956D011A43351B7431308 /* TurmiteCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TurmiteCore;
+		};
+		2F90CFBA5935D6DCBA3E59D7 /* TurmiteCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TurmiteCore;
+		};
+		6F7EA3CCFE32D37745CD536F /* TurmiteCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TurmiteCore;
+		};
+		9E4828E409B7735738E2720F /* TurmiteCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TurmiteCore;
+		};
+		E553817D3570730C8B95AA11 /* TurmiteCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TurmiteCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6CB5BD6F9F4AA498C81CCC1C /* Project object */;
+}

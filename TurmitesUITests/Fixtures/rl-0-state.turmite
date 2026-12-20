@@ -1,0 +1,28 @@
+{
+  "createdAt" : "2025-08-12T12:00:00Z",
+  "digest" : "47f9ebfbaf548717",
+  "formatVersion" : 3,
+  "initial" : {
+    "components" : [
+
+    ],
+    "heads" : [
+
+    ]
+  },
+  "log" : [
+
+  ],
+  "name" : "rl-0-state",
+  "notes" : "",
+  "palette" : "Paper",
+  "rule" : "RL",
+  "savedWith" : "scratch generator",
+  "state" : "YnZ4Mi4TAABkAAAEABUAcF2YBptzLQAAuAAAAD10EAnnpxNaCkChpcDFFZMCtBeTiwfgZwCOjuAB4OgBgKNv4AgAAAAAAI4AAAAAAICH4SM4AeAEADgGAAAA4K8AAOAjAI6PT04A4CMAADgBAE44AeD4BABOOOGEP+D4hI8AOIbjkz\/gD+Dk+Ph1OObk5IQ\/gI8AAE4AAAAAAACAEwDgBE4AAAAAAAAAAADgBAAAAAAAAAAATgAAAAAAAOiAr4R34WhIbBKpjf2j47d4k4K961utY1YrspY7zfQDIc+mQ0vRCArvyn208veeVpPbD3KuU1zN4zZOM5gAAAAAAAAAAAAgaGQUb9b\/vxWok0uSv8uw1YngCv8nOIOAK1jEKRkzGWOCoQFidngk",
+  "step" : 0,
+  "topology" : {
+    "infinite" : {
+
+    }
+  }
+}

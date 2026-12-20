@@ -1,0 +1,221 @@
+# XcodeGen project definition (see README.md — the generated Turmites.xcodeproj
+# is committed; regenerate with `xcodegen generate` after editing this file).
+# XcodeGen is a build-time dev tool only: the app and TurmiteCore have no
+# third-party dependencies (SPEC.md §0).
+name: Turmites
+options:
+  bundleIdPrefix: com.liamwelsh
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    # One version across app + extensions (Quick Look requires the match).
+    MARKETING_VERSION: "0.8.0"
+    CURRENT_PROJECT_VERSION: 9
+    SWIFT_VERSION: "6.0"                # Swift 6 language mode …
+    SWIFT_STRICT_CONCURRENCY: complete  # … with strict concurrency everywhere (SPEC.md §0)
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    SWIFT_TREAT_WARNINGS_AS_ERRORS: NO
+    DEAD_CODE_STRIPPING: YES
+
+packages:
+  TurmiteCore:
+    path: Packages/TurmiteCore
+
+targets:
+  Turmites:
+    type: application
+    platform: macOS
+    sources:
+      - path: Turmites
+        # A developer note, not a resource (review F236).
+        excludes:
+          - "Resources/README.md"
+      - path: LICENSE
+        buildPhase: resources
+      - path: THIRD_PARTY_NOTICES.md
+        buildPhase: resources
+      # The document's compressed saved state (format v3, Q29) — shared with
+      # the Quick Look extensions and the hostless tests.
+      - path: TurmitesQuickLook/Shared/DocumentState.swift
+    dependencies:
+      - package: TurmiteCore
+      - target: TurmitesQLThumbnail
+      - target: TurmitesQLPreview
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.liamwelsh.turmites
+        PRODUCT_NAME: Turmites
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_ENTITLEMENTS: Turmites/Turmites.entitlements
+        CODE_SIGN_IDENTITY: "-"
+        GENERATE_INFOPLIST_FILE: YES
+        COMBINE_HIDPI_IMAGES: YES
+        # M8: RRLL at step 16,464 (the mirror-H symmetry landmark),
+        # Generated from the simulated pattern.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # §7.10: strings externalised in a String Catalog (base English).
+        # Xcode extracts SwiftUI literals into Localizable.xcstrings on
+        # build; locale-grouped numerals come from .formatted() throughout.
+        SWIFT_EMIT_LOC_STRINGS: YES
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+      configs:
+        # Release products must never carry get-task-allow: an ad-hoc
+        # identity injects it by default and notarization refuses the
+        # binary outright (release-readiness review). Debug keeps it for
+        # the debugger. Local Release builds use ad hoc signing.
+        Release:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    # Declared document types (§7, M8): .turmite / .turmitesurvey open by
+    # double-click; the app-side UTType constants use exportedAs identifiers.
+    info:
+      path: Turmites/Info.plist
+      properties:
+        # The version keys follow the build settings (review F264: the
+        # generated plists hard-coded 1.0 / 1).
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.education
+        NSHumanReadableCopyright: "© 2026 Liam Welsh. MIT License. Includes material © 2025 gturk1. See Help › Credits, licences, and privacy."
+        # The app uses no encryption and makes no connections (SPEC §7.6);
+        # the key only matters for an App Store upload, where its absence
+        # stops every submission to ask.
+        ITSAppUsesNonExemptEncryption: false
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Turmite Experiment
+            CFBundleTypeRole: Editor
+            LSHandlerRank: Owner
+            LSItemContentTypes: [com.liamwelsh.turmites.turmite]
+          - CFBundleTypeName: Turmite Survey
+            CFBundleTypeRole: Editor
+            LSHandlerRank: Owner
+            LSItemContentTypes: [com.liamwelsh.turmites.survey]
+        UTExportedTypeDeclarations:
+          - UTTypeIdentifier: com.liamwelsh.turmites.turmite
+            UTTypeDescription: Turmite Experiment
+            UTTypeConformsTo: [public.json]
+            UTTypeTagSpecification:
+              public.filename-extension: [turmite]
+          - UTTypeIdentifier: com.liamwelsh.turmites.survey
+            UTTypeDescription: Turmite Survey
+            UTTypeConformsTo: [public.json]
+            UTTypeTagSpecification:
+              public.filename-extension: [turmitesurvey]
+    scheme:
+      testTargets:
+        - TurmitesTests
+        - TurmitesUITests
+
+  # Quick Look extensions (M8 distribution polish): Finder thumbnails and
+  # spacebar previews for .turmite documents — a budgeted engine run of the
+  # document itself, rendered like the Library cards.
+  TurmitesQLThumbnail:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: TurmitesQuickLook/Thumbnail
+      - path: TurmitesQuickLook/Shared
+      - path: Turmites/Rendering/Palette.swift
+    dependencies:
+      - package: TurmiteCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.liamwelsh.turmites.qlthumbnail
+        CODE_SIGN_ENTITLEMENTS: TurmitesQuickLook/QuickLook.entitlements
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
+        GENERATE_INFOPLIST_FILE: YES
+        SKIP_INSTALL: YES
+      configs:
+        Release:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    info:
+      path: TurmitesQuickLook/Thumbnail/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.quicklook.thumbnail
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ThumbnailProvider
+          NSExtensionAttributes:
+            QLSupportedContentTypes: [com.liamwelsh.turmites.turmite]
+            QLThumbnailMinimumDimension: 0
+
+  TurmitesQLPreview:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: TurmitesQuickLook/Preview
+      - path: TurmitesQuickLook/Shared
+      - path: Turmites/Rendering/Palette.swift
+    dependencies:
+      - package: TurmiteCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.liamwelsh.turmites.qlpreview
+        CODE_SIGN_ENTITLEMENTS: TurmitesQuickLook/QuickLook.entitlements
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
+        GENERATE_INFOPLIST_FILE: YES
+        SKIP_INSTALL: YES
+      configs:
+        Release:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    info:
+      path: TurmitesQuickLook/Preview/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.quicklook.preview
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).PreviewProvider
+          NSExtensionAttributes:
+            QLSupportedContentTypes: [com.liamwelsh.turmites.turmite]
+            QLSupportsSearchableItems: false
+            QLIsDataBasedPreview: true
+
+  # Exercise the real session, views and exporters without launching an app
+  # or touching the user's autosave. The app entry point stays out.
+  TurmitesLogic:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Turmites
+        includes: ["**/*.swift"]
+        excludes: ["App/TurmitesApp.swift"]
+      - path: TurmitesQuickLook/Shared
+    dependencies:
+      - package: TurmiteCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.liamwelsh.turmites.logic
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_IDENTITY: "-"
+        SKIP_INSTALL: YES
+
+  TurmitesTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: TurmitesTests
+    dependencies:
+      - target: TurmitesLogic
+      - package: TurmiteCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.liamwelsh.turmites.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+  TurmitesUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - path: TurmitesUITests
+    dependencies:
+      - target: Turmites
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.liamwelsh.turmites.uitests
+        GENERATE_INFOPLIST_FILE: YES

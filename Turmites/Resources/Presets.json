@@ -1,0 +1,1079 @@
+[
+  {
+    "id": "langton-rl",
+    "name": "Langton's vant",
+    "rule": "RL",
+    "blurb": "The original two-colour vant shows early half-turn symmetry, an irregular phase and a period-104 highway. Does every start with finitely many marked cells eventually produce a highway?",
+    "citation": "Langton 1986 §11.2; Stewart 1994; Maldonado et al. 2017; Turk 2025 §3",
+    "conventionNote": "The head starts at (0, 0) facing north. Rotating the initial heading on a blank plane rotates the drawing. Reversing every turn reflects the walk. Check both conventions before comparing published figures.",
+    "landmarks": [
+      {
+        "name": "symmetry",
+        "step": 184
+      },
+      {
+        "name": "symmetry",
+        "step": 368
+      },
+      {
+        "name": "symmetry",
+        "step": 472
+      },
+      {
+        "name": "highway begins",
+        "step": 10000
+      },
+      {
+        "name": "Fig. 2a",
+        "step": 11200
+      }
+    ],
+    "thumbnailStep": 11200
+  },
+  {
+    "id": "langton-lr",
+    "name": "Langton's vant (mirror)",
+    "rule": "LR",
+    "blurb": "The mirror twin — Dewdney's 1989 one-state tur-mite table is this form. The same automaton up to reflection: chaos, then a period-104 highway of opposite chirality.",
+    "citation": "Dewdney 1989",
+    "conventionNote": "Ant numbering names the mirror pair: LR and RL are both ant 2.",
+    "landmarks": [
+      {
+        "name": "highway begins",
+        "step": 10000
+      },
+      {
+        "name": "Fig. 2a (mirror)",
+        "step": 11200
+      }
+    ],
+    "thumbnailStep": 11200
+  },
+  {
+    "id": "trivial-r",
+    "name": "Trivial R (ant 1)",
+    "rule": "R",
+    "blurb": "Start on any square of the plane. Four right turns bring this ant back to the same pose. Try RR or RRR to see how the colours can keep changing while the head repeats its route.",
+    "citation": "Gale 1998 p. 92; Stewart 1994; Maldonado et al. 2017 §1",
+    "landmarks": [
+      {
+        "name": "full cycle",
+        "step": 4
+      }
+    ],
+    "thumbnailStep": 8
+  },
+  {
+    "id": "ant-4-rll",
+    "name": "Ant 4 (RLL)",
+    "rule": "RLL",
+    "blurb": "Early mirror symmetry gives way to an irregular patch. Jump to 236, then run ahead and watch the Log. Propp reported more than 150 million steps without a clear lasting structure.",
+    "citation": "Gale 1998 pp. 93–94; Stewart 1994",
+    "landmarks": [
+      {
+        "name": "transient",
+        "step": 236
+      }
+    ],
+    "thumbnailStep": 100000
+  },
+  {
+    "id": "ant-6-rrl",
+    "name": "Ant 6 (RRL)",
+    "rule": "RRL",
+    "blurb": "A short route into a highway with a period of 18. Add some marks around the starting point to test how quickly the head finds a repeating path.",
+    "citation": "Gale 1998 p. 94; Stewart 1994; Maldonado et al. 2017 Fig. 2b",
+    "landmarks": [
+      {
+        "name": "highway",
+        "step": 150
+      },
+      {
+        "name": "Fig. 2b",
+        "step": 786
+      }
+    ],
+    "thumbnailStep": 786,
+    "conventionNote": "Canonical app run: head at (0,0) facing North. Maldonado et al. start their ant under the paper's own heading convention (as for Langton's vant, Fig. 2a — the same relationship), so Fig. 2b is this run rotated 180°; the period and the step landmarks transfer unchanged."
+  },
+  {
+    "id": "ant-8-rlll",
+    "name": "Ant 8 (RLLL)",
+    "rule": "RLLL",
+    "blurb": "Look for small repeated shapes along the edge of the growing patch. The mirror symmetry at 84 and a brief period-20 candidate both disappear. The Log records the detector's retraction.",
+    "citation": "Gale 1998 p. 94; Stewart 1994",
+    "landmarks": [],
+    "thumbnailStep": 50000
+  },
+  {
+    "id": "ant-12-rrll",
+    "name": "Ant 12 (RRLL)",
+    "rule": "RRLL",
+    "blurb": "Try a horizontal mirror at step 16,464. This is the pattern Propp associated with a beaver. Switch to Truchet to explore why even runs of turns lead to repeated symmetry.",
+    "citation": "Gale 1998 pp. 95–96; Stewart 1994; Dewdney 1989; Turk 2025",
+    "conventionNote": "GPST (1995) show the track in Fig. 2 and its Truchet picture in Fig. 8, both at 16,464. Their string LLRR reverses the turns of RRLL, and their starting heading differs from ours. Compare the pictures allowing for both reflection and rotation.",
+    "landmarks": [
+      {
+        "name": "the beaver",
+        "step": 16464
+      },
+      {
+        "name": "Fig. 13.7",
+        "step": 186848
+      },
+      {
+        "name": "Maldonado",
+        "step": 281498
+      }
+    ],
+    "thumbnailStep": 16464
+  },
+  {
+    "id": "ant-13-rrlr",
+    "name": "Ant 13 (RRLR)",
+    "rule": "RRLR",
+    "blurb": "Watch the long irregular phase give way to a highway. Stewart and Gale print a period of 388. The engine detects a period of 384 at step 258,048. Compare the head's position and heading one period apart.",
+    "citation": "Gale 1998 p. 94 and Stewart 1994. Period and detection step measured in Turmites.",
+    "landmarks": [
+      {
+        "name": "chaos",
+        "step": 250000
+      },
+      {
+        "name": "highway",
+        "step": 260000
+      }
+    ],
+    "thumbnailStep": 260000
+  },
+  {
+    "id": "turk-spiral",
+    "name": "Turk's spiral",
+    "rule": "Lb1 Fa2 / Rb1 Rb1",
+    "blurb": "The two-state turmite from Dewdney's 1989 column: it spirals outward in squares, each larger than the last by roughly the golden ratio.",
+    "citation": "Dewdney 1989 p. 181; Turk 2025 §4.1 Fig. 6",
+    "landmarks": [],
+    "thumbnailStep": 30000
+  },
+  {
+    "id": "rf-counter",
+    "name": "RF binary counter",
+    "rule": "RF",
+    "blurb": "Pause when the head comes home and read the paired marks as binary digits. Each excursion adds one. A mirror through the track shows both copies of the number.",
+    "citation": "Turk 2025 §3 Fig. 4",
+    "landmarks": [
+      {
+        "name": "home 1",
+        "step": 4
+      },
+      {
+        "name": "home 2",
+        "step": 12
+      },
+      {
+        "name": "home 4",
+        "step": 28
+      },
+      {
+        "name": "home 8",
+        "step": 60
+      },
+      {
+        "name": "home 10",
+        "step": 72
+      }
+    ],
+    "thumbnailStep": 2000
+  },
+  {
+    "id": "rrf-counter",
+    "name": "RRF counter (base 3)",
+    "rule": "RRF",
+    "blurb": "The base-3 sibling of the RF binary counter: three symbols, the same ever-lengthening counting path.",
+    "citation": "Turk 2025 §3",
+    "landmarks": [
+      {
+        "name": "home 1",
+        "step": 4
+      },
+      {
+        "name": "home 3",
+        "step": 16
+      },
+      {
+        "name": "home 8",
+        "step": 40
+      }
+    ],
+    "thumbnailStep": 2000
+  },
+  {
+    "id": "rrrf-counter",
+    "name": "RRRF counter (base 4)",
+    "rule": "RRRF",
+    "blurb": "The base-4 counter: four symbols cycling under three right turns and a forward step.",
+    "citation": "Turk 2025 §3",
+    "landmarks": [
+      {
+        "name": "home 1",
+        "step": 4
+      },
+      {
+        "name": "home 3",
+        "step": 12
+      },
+      {
+        "name": "home 8",
+        "step": 40
+      }
+    ],
+    "thumbnailStep": 2000
+  },
+  {
+    "id": "b-rl",
+    "name": "(B)RL",
+    "rule": "(B)RL",
+    "blurb": "Turk's transient-prefix notation: turn back on the first visit to a cell, then alternate right and left. Builds a twofold rotationally symmetric pattern by endlessly re-tracing paths to add one cell at a time.",
+    "citation": "Turk 2025 §3 Fig. 5 (milestones engine-verified)",
+    "landmarks": [
+      {
+        "name": "symmetry",
+        "step": 428
+      },
+      {
+        "name": "symmetry",
+        "step": 1034
+      },
+      {
+        "name": "symmetry",
+        "step": 2224
+      }
+    ],
+    "thumbnailStep": 20000
+  },
+  {
+    "id": "ant-9-rllr",
+    "name": "Ant 9 (RLLR)",
+    "rule": "RLLR",
+    "blurb": "Recurrent bilateral symmetry, landmark step 38,836 — the Gale book's Fig. 13.8 settles the GPST preprint's internal 36,836/38,836 misprint in favour of 38,836.",
+    "citation": "Gale 1998 pp. 94–96 Fig. 13.8; GPST 1995 Fig. 3; Turk 2025 Fig. 3b",
+    "conventionNote": "LRRL is the mirror twin; both are ant 9.",
+    "landmarks": [
+      {
+        "name": "symmetry",
+        "step": 38836
+      }
+    ],
+    "thumbnailStep": 38836
+  },
+  {
+    "id": "ant-51",
+    "name": "Ant 51 (LLRRLL)",
+    "rule": "LLRRLL",
+    "blurb": "Compare the mirror symmetries of ants 33, 39, 48, 51, 57 and 60. Why does each of these six-letter rules have a number divisible by three? Chapter 5 has a hint.",
+    "citation": "Gale 1998 p. 96; GPST 1995 §4 (events engine-verified)",
+    "landmarks": [
+      {
+        "name": "symmetry",
+        "step": 132
+      },
+      {
+        "name": "symmetry",
+        "step": 1964
+      },
+      {
+        "name": "symmetry",
+        "step": 21484
+      }
+    ],
+    "thumbnailStep": 30000
+  },
+  {
+    "id": "ant-14-rrrl",
+    "name": "Ant 14 (RRRL)",
+    "rule": "RRRL",
+    "blurb": "The first highway announcement comes at step 256. Its period of 52 is half that of ant 2. Compare the shape of the trail with ant 6.",
+    "citation": "Gale 1998 ch. 13 p. 94 (period 52 engine-verified)",
+    "landmarks": [
+      {
+        "name": "highway",
+        "step": 256
+      },
+      {
+        "name": "highway",
+        "step": 10000
+      }
+    ],
+    "thumbnailStep": 10000
+  },
+  {
+    "id": "ant-27-rrlrr",
+    "name": "Ant 27 (RRLRR)",
+    "rule": "RRLRR",
+    "blurb": "Trace a single edge of this five-symbol square spiral. A long straight stretch briefly suggests a highway with period 24. At a corner the detector retracts that prediction.",
+    "citation": "Gale 1998 ch. 13 p. 96, Fig. 13.9",
+    "landmarks": [
+      {
+        "name": "spiral",
+        "step": 10000
+      },
+      {
+        "name": "spiral",
+        "step": 100000
+      },
+      {
+        "name": "spiral",
+        "step": 1000000
+      }
+    ],
+    "thumbnailStep": 100000
+  },
+  {
+    "id": "gale-cohen-bounded",
+    "name": "Cohen's bounded ant",
+    "rule": "Rb1 La1 Fc1",
+    "blurb": "The unboundedness theorem's hypothesis made sharp. Add a third kind of cell — gray (c), which the ant crosses without turning or changing it — and the h-cell/v-cell partition collapses. Cohen's configuration of four gray and six black cells traps the ant in a cycle of exactly 52 steps, forever.",
+    "citation": "Gale 1998 ch. 10 p. 65, Fig. 10.6 (transcribed from the book; period 52 engine-verified)",
+    "conventionNote": "Gale's ant moves then reads; ours reads then moves, so his marker on the origin heading north is our ant on the origin heading north with the origin white. Read that way the figure gives exactly his period 52 (the gray-origin reading gives 60). Gray = symbol c: Fc1 in the table ('gray' is colour c).",
+    "landmarks": [
+      {
+        "name": "one cycle",
+        "step": 52
+      },
+      {
+        "name": "two cycles",
+        "step": 104
+      },
+      {
+        "name": "still home",
+        "step": 10000
+      }
+    ],
+    "thumbnailStep": 104,
+    "initial": {
+      "components": [
+        {
+          "pattern": {
+            "_0": "turmite-pattern v1\nanchor 0 0\nhead 0 0 N 1\n\n..c\nb.b\nbcb\n.c.\n...\ncbb\n"
+          }
+        }
+      ],
+      "heads": []
+    }
+  },
+  {
+    "id": "gale-web-spinner",
+    "name": "Web spinner",
+    "rule": "Rb1 La1 Fc1",
+    "blurb": "A row of five gray cells produces nested diamonds. Watch for the break in symmetry that precedes a period-104 highway, detected here at step 9,216.",
+    "citation": "Gale 1998 ch. 10 pp. 65–66, Figs. 10.7–10.10 (highway onset engine-verified)",
+    "conventionNote": "The north-facing marker in Gale's diagram sits on the middle gray cell. Reading before moving puts the head one cell further north here. Gale places the onset near step 9,000. The detector reports it at 9,216.",
+    "landmarks": [
+      {
+        "name": "web",
+        "step": 600
+      },
+      {
+        "name": "web",
+        "step": 3000
+      },
+      {
+        "name": "highway",
+        "step": 9216
+      },
+      {
+        "name": "highway",
+        "step": 12000
+      }
+    ],
+    "thumbnailStep": 3000,
+    "initial": {
+      "components": [
+        {
+          "pattern": {
+            "_0": "turmite-pattern v1\nanchor 0 0\nhead 2 1 N 1\n\nccccc\n"
+          }
+        }
+      ],
+      "heads": []
+    }
+  },
+  {
+    "id": "ant-5-rlr",
+    "name": "Ant 5 (RLR)",
+    "rule": "RLR",
+    "blurb": "Look for half-turn symmetry at 616. At step 150,000,000 the central 21 × 21 window contains 128 blanks, 149 ones and 164 twos. Compare Propp's reported counts of 79, 190 and 172.",
+    "citation": "Gale 1998 ch. 13 p. 94. Rule example from English Wikipedia contributors, Langton's ant, Extension to multiple colors (CC BY-SA 4.0). Measurements by Turmites.",
+    "landmarks": [
+      {
+        "name": "symmetry",
+        "step": 192
+      },
+      {
+        "name": "crowning symmetry",
+        "step": 616
+      },
+      {
+        "name": "chaos",
+        "step": 100000
+      },
+      {
+        "name": "anomaly probe",
+        "step": 150000000
+      }
+    ],
+    "thumbnailStep": 50000,
+    "conventionNote": "In Measure, centre the Window probe on the origin with radius 10. The landmark uses exactly 150,000,000 steps. The reason for the difference from Propp's counts is unclear. Advance a few steps and measure again."
+  },
+  {
+    "id": "square-lrrrrrllr",
+    "name": "Square filler (LRRRRRLLR)",
+    "rule": "LRRRRRLLR",
+    "blurb": "Measure the growing square at 10,000 and 100,000 steps. It expands from 24 to 132 cells across. At one million steps the side length is 488 and only eight cells inside remain unvisited. Zoom in to inspect the diagonal seams.",
+    "citation": "Rule example from English Wikipedia contributors, Langton's ant, Extension to multiple colors (CC BY-SA 4.0). Measurements by Turmites.",
+    "conventionNote": "The mirror twin of ant 262 (L-leading; the Rule tab's ant-number readout flags it). Mirror twins trace reflected pictures; the square is its own reflection.",
+    "landmarks": [
+      {
+        "name": "24×24",
+        "step": 10000
+      },
+      {
+        "name": "132×132",
+        "step": 100000
+      },
+      {
+        "name": "488×488",
+        "step": 1000000
+      }
+    ],
+    "thumbnailStep": 100000
+  },
+  {
+    "id": "convoluted-highway",
+    "name": "Convoluted highway (LLRRRLRLRLLR)",
+    "rule": "LLRRRLRLRLLR",
+    "blurb": "At 35,840 the detector finds a westbound highway. Each repeat takes 1,968 steps and moves the head 16 cells west, an average of 123 steps per cell of progress. Zoom out to compare the width of the trail with its starting patch.",
+    "citation": "Rule example from English Wikipedia contributors, Langton's ant, Extension to multiple colors (CC BY-SA 4.0). Measurements by Turmites.",
+    "conventionNote": "The mirror twin of ant 3158 (L-leading). Wikipedia's picture is a reflection/rotation of this run; the period and the step landmarks transfer unchanged.",
+    "landmarks": [
+      {
+        "name": "chaos",
+        "step": 20000
+      },
+      {
+        "name": "highway",
+        "step": 35840
+      },
+      {
+        "name": "highway",
+        "step": 100000
+      }
+    ],
+    "thumbnailStep": 50000
+  },
+  {
+    "id": "triangle-rrlllrlllrrr",
+    "name": "Growing triangle (RRLLLRLLLRRR)",
+    "rule": "RRLLLRLLLRRR",
+    "blurb": "Around step 15,900 a triangle of symbol 6 emerges. It moves southwest and grows as it goes. Check the thin connections to the initial patch and follow the transient highway reports along its edges.",
+    "citation": "Rule example from English Wikipedia contributors, Langton's ant, Extension to multiple colors (CC BY-SA 4.0). Measurements by Turmites.",
+    "landmarks": [
+      {
+        "name": "chaos",
+        "step": 15000
+      },
+      {
+        "name": "base forms",
+        "step": 15900
+      },
+      {
+        "name": "triangle",
+        "step": 20000
+      },
+      {
+        "name": "growing",
+        "step": 50000
+      },
+      {
+        "name": "migrating",
+        "step": 200000
+      }
+    ],
+    "thumbnailStep": 50000
+  },
+  {
+    "id": "langton-2vant",
+    "name": "Langton 2-vant colony",
+    "rule": "RL",
+    "blurb": "The two starting poses are related by a half-turn. Watch the ants share a growing central pattern, then separate along highways in opposite directions.",
+    "citation": "Langton 1986 §11.2, Plate 10",
+    "conventionNote": "This experiment uses poses inspired by Langton's plate and the agreement rule for simultaneous writes (Turk 2025, §4.3). Two heads may occupy the same cell and continue independently.",
+    "landmarks": [
+      {
+        "name": "cooperative build",
+        "step": 2000
+      },
+      {
+        "name": "twin highways",
+        "step": 7168
+      }
+    ],
+    "thumbnailStep": 2000,
+    "initial": {
+      "components": [],
+      "heads": [
+        {
+          "id": 0,
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "direction": 0,
+          "state": 1
+        },
+        {
+          "id": 1,
+          "position": {
+            "x": 2,
+            "y": 0
+          },
+          "direction": 2,
+          "state": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "langton-8vant",
+    "name": "Langton 8-vant colony",
+    "rule": "RL",
+    "blurb": "Start with eight heads in a ring. The four outer heads leave on highways while the inner four keep crossing one another's trails. Compare the two sets of departure times in the Log.",
+    "citation": "Langton 1986 §11.2, Plates 11a–b",
+    "conventionNote": "This symmetric arrangement is inspired by Langton's plate. Heads may share a cell. Simultaneous writes use the agreement rule (Turk 2025, §4.3).",
+    "landmarks": [
+      {
+        "name": "meander",
+        "step": 2000
+      },
+      {
+        "name": "four arms",
+        "step": 6100
+      },
+      {
+        "name": "eight arms",
+        "step": 90000
+      }
+    ],
+    "thumbnailStep": 2000,
+    "initial": {
+      "components": [],
+      "heads": [
+        {
+          "id": 0,
+          "position": {
+            "x": 2,
+            "y": 0
+          },
+          "direction": 0,
+          "state": 1
+        },
+        {
+          "id": 1,
+          "position": {
+            "x": 0,
+            "y": -3
+          },
+          "direction": 1,
+          "state": 1
+        },
+        {
+          "id": 2,
+          "position": {
+            "x": -3,
+            "y": -1
+          },
+          "direction": 2,
+          "state": 1
+        },
+        {
+          "id": 3,
+          "position": {
+            "x": -1,
+            "y": 2
+          },
+          "direction": 3,
+          "state": 1
+        },
+        {
+          "id": 4,
+          "position": {
+            "x": 0,
+            "y": 2
+          },
+          "direction": 0,
+          "state": 1
+        },
+        {
+          "id": 5,
+          "position": {
+            "x": 2,
+            "y": -1
+          },
+          "direction": 1,
+          "state": 1
+        },
+        {
+          "id": 6,
+          "position": {
+            "x": -1,
+            "y": -3
+          },
+          "direction": 2,
+          "state": 1
+        },
+        {
+          "id": 7,
+          "position": {
+            "x": -3,
+            "y": 0
+          },
+          "direction": 3,
+          "state": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "turk-dragon",
+    "name": "Dragon curve",
+    "rule": "Fg2 -- -- -- -- -- -- / Rb7 -- -- -- -- -- -- / Bb3 Re3 Lf3 Fg3 -- -- Fd4 / Ba3 Lb4 Rc4 Fd4 Bb5 Bc6 Bd7 / Bc4 Rb5 Lc5 Fd5 -- -- -- / Bb4 Rb6 Lc6 Fd6 -- -- -- / Bd4 Rb7 Lc7 Fd7 -- -- --",
+    "blurb": "A seven-state turmite folding a strip: each generation marks the path, appends a right turn and replays the path reversed and flipped — the paper-folding recurrence. Fold k completes at (2^(2k+3) + 3·2^(k+1) − 20)/3 steps; the turns along the path are the regular paper-folding sequence.",
+    "citation": "Turk 2025 §4.2, Fig. 10–11; table from Turk's repository (MIT)",
+    "conventionNote": "The table comes from key '7' in Turk's code. The head starts at the origin facing east. Symbols b, c and d record right, left and straight. Symbols e, f and g are their marked versions. Fold 12 occupies 8,192 cells.",
+    "landmarks": [
+      {
+        "name": "fold 4",
+        "step": 708
+      },
+      {
+        "name": "fold 6",
+        "step": 11044
+      },
+      {
+        "name": "fold 8",
+        "step": 175268
+      },
+      {
+        "name": "fold 10",
+        "step": 2798244
+      },
+      {
+        "name": "fold 12",
+        "step": 44747428
+      }
+    ],
+    "thumbnailStep": 175268,
+    "initial": {
+      "components": [],
+      "heads": [
+        {
+          "direction": 1,
+          "id": 0,
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "state": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "turk-sieve",
+    "name": "Prime sieve",
+    "rule": "Fa2[F4] Fb6 -- Fd1 Fe6 / La3 -- -- -- -- / Re2[B1] -- -- -- -- / Fb5[L9] -- -- -- -- / Fb5 -- -- -- -- / Bc7 Bb8 Fc6 Bc7 Be8 / Bd1 Fb7 Fc7 Fd7 Fe7 / Bb6 Fb8 Fc8 Fd8 Fe8 / Fe9[R10] Fa9 -- -- -- / Ba12 Fb11 -- -- Fe10 / Ba12 H Fc11 Fd11 Be13 / Ba10 Fb12 Fc12 Fd12 Fe12 / H Fb13 Fc13 Fd13 Fb13",
+    "blurb": "Thirteen states and spawning: the first head lays the diagonal, spawning a column marker every second step; its child builds the bottom row and west column, which spawns a checker per row. A prime's checker reaches the diagonal, walks back and marks column 0 b — read upward.",
+    "citation": "Turk 2025 §4.3, Fig. 12–13; table from Turk's repository (MIT)",
+    "conventionNote": "Row 61 is marked at step 2,049. By step 3,000 the machine has spawned 4,498 heads and 4,081 heads remain active. Compare these counts to see how many checkers have finished. The cost per step grows with the population.",
+    "landmarks": [
+      {
+        "name": "primes to 61",
+        "step": 2050
+      },
+      {
+        "name": "primes to 100",
+        "step": 5000
+      },
+      {
+        "name": "zoomed out",
+        "step": 10000
+      }
+    ],
+    "thumbnailStep": 2050,
+    "initial": {
+      "components": [],
+      "heads": [
+        {
+          "direction": 1,
+          "id": 0,
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "state": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "turk-fibonacci",
+    "name": "Universal turmite: Fibonacci",
+    "rule": "Fa1 Fe3 -- Fd2 Fe1 Ff1 Lg4 / Bc3 Bc3 Fb2 -- -- -- -- / Fa3 Fb3 -- Rd3 Lb3 Lf1 Bg9 / Ba9 Fc4 Fb5 Rd4 -- Lf6 Fg4 / Ba7 Bb6 Bc6 -- -- Rf6 Fg5 / -- Fb6 Fc6 Rd3 Fb3 Ff6 Fg6 / Fa7 Fa7 Fc6 Rd3 Fe8 Lf8 -- / Fa8 Re8 Lc4 Rd5 Fe8 Ff8 Fg8 / Fa9 Fe8 -- Rd9 Fe3 Lf8 --",
+    "blurb": "Turk's nine-state universal turmite running a 13-instruction program: four binary counters (b = 0, c = 1, least digit lowest), an instruction selector and a jump table in cells. Each iteration adds the last two numbers; Figure 21's snapshot (c1 = 21, c2 = c3 = 34) is step 32,524.",
+    "citation": "Turk 2025 §5, Fig. 20–21; table and program from Turk's repository (MIT)",
+    "landmarks": [
+      {
+        "name": "F8 = 21",
+        "step": 13111
+      },
+      {
+        "name": "Fig. 21",
+        "step": 32524
+      },
+      {
+        "name": "F10 = 55",
+        "step": 52318
+      },
+      {
+        "name": "F12 = 144",
+        "step": 135810
+      },
+      {
+        "name": "F16 = 987",
+        "step": 924098
+      },
+      {
+        "name": "F21 = 10,946",
+        "step": 10231296
+      }
+    ],
+    "thumbnailStep": 32524,
+    "initial": {
+      "components": [
+        {
+          "pattern": {
+            "_0": "turmite-pattern v1\nanchor 0 0\nhead 7 -5 S 1\n\n.......................................\n.......f..dg.c.........................\n.......f.....dg.c......................\n.......f........dg.....................\n.......f...........dg..................\n.......................................\n.......................................\nfffffffb...............................\nfffcfffe...f...........................\ngffgfgfe........f......................\ngffgfdfeg..............................\ngfcffffe......f........................\ngfgffgfe..f............................\ngfgffdfeg..............................\ngffcfffe.........f.....................\ngffgfgfe...........f...................\ngffgfdfeg..............................\ndffffffe............f..................\nfffffgfe.....f.........................\nfffffgfe........f......................\nfffffdfeg..............................\n"
+          }
+        }
+      ],
+      "heads": []
+    },
+    "conventionNote": "Counters run north from their d base cells at (10,−1), (13,−2), (16,−3), (19,−4); the b in column 7 is the instruction pointer. Program text from Turk's data/fibonacci.txt; the picture matches Fig. 21 directly."
+  },
+  {
+    "id": "turk-rl-simulator",
+    "name": "Universal constructor: RL simulator",
+    "rule": "Fa1 Fe3 -- Fd2 Fe1 Ff1 Lg4 Rh8 Fi1 Fa11 Fb11 Fc11 Fd11 Fe11 Ff11 Fg11 Fh11 Fi11 / Bc3 Bc3 Fb2 -- -- -- -- Fh7 Lj12 Fj2 Fk2 Fl2 Fm2 Fn2 Fo2 Fp2 Fq2 Fr2 / Fa3 Fb3 Lc3 Rd3 Lb3 Lf1 Bg9 Fh5 Ri1 Ri16 Ri16 Ri16 Ri16 Ri16 Ri16 Ri16 Ri16 Ri16 / Ba9 Fc4 Fb5 Rd4 -- Lf6 Fg4 Fh5 Li17 Fj4 Fk4 Fl4 Fm4 Fn4 Fo4 Fp4 Fq4 Fr4 / Ba7 Bb6 Bc6 -- -- Rf6 Fg5 -- Li20 Fj5 Fk5 Fl5 Fm5 Fn5 Fo5 Fp5 Fq5 Fr5 / Ri11 Fb6 Fc6 Rd3 Fb3 Ff6 Fg6 Fh3 -- Fj6 Fk6 Fl6 Fm6 Fn6 Fo6 Fp6 Fq6 Fr6 / Fa7 Fa7 Fc6 Rd3 -- -- -- Fh4 Ba3 Fj7 Fk7 Fl7 Fm7 Fn7 Fo7 Fp7 Fq7 Fr7 / Fa8 Re8 Lc4 Rd5 Fe8 Ff8 Fg8 Fh10 Li18 Fj8 -- -- -- -- -- -- -- -- / Fa9 Fe8 Lc9 Rd9 Fe3 Lf8 -- Fh9 Ri9 Fj9 Fk9 Fl9 Fm9 Fn9 Fo9 Fp9 Fq9 Fr9 / -- -- -- -- -- -- -- Fh2 Li19 Fj10 -- -- -- -- -- -- -- -- / Fa3 -- -- -- -- -- -- Fh11 Ri11 Fj11 Fk11 Fl11 Fm11 Fn11 Fo11 Fp11 Fq11 Fr11 / Ra14 Rb14 Rc14 Rd14 Re14 Rf14 Rg14 Rh14 Ri14 Rj13 Rk13 Rl13 Rm13 Rn13 Ro13 Rp13 Rq13 Rr13 / Bj13 Bk13 Bl13 Bm13 Bn13 Bo13 Bp13 Bq13 Br13 Ra12 Rb12 Rc12 Rd12 Re12 Rf12 Rg12 Rh12 Ri12 / Ra6 Rb6 Rc6 Rd6 Re6 Rf6 Rg6 Rh6 Ri6 La11 Lb11 Lc11 Ld11 Le11 Lf11 Lg11 Lh11 Li11 / Ba14 Bb14 Bc14 Bd14 Be14 Bf14 Bg14 Bh14 Bi14 Ba16 Bb16 Bc16 Bd16 Be16 Bf16 Bg16 Bh16 Bi16 / Rj15 Rk15 Rl15 Rm15 Rn15 Ro15 Rp15 Rq15 Rr15 Rj16 Rk16 Rl16 Rm16 Rn16 Ro16 Rp16 Rq16 Rr16 / Bb11 Bc11 Bd11 Be11 Bf11 Bg11 Bh11 Bi11 Bi11 Fj17 Fk17 Fl17 Fm17 Fn17 Fo17 Fp17 Fq17 Fr17 / Bj11 Bk11 Bl11 Bm11 Bn11 Bo11 Bp11 Bq11 Br11 Fj18 Fk18 Fl18 Fm18 Fn18 Fo18 Fp18 Fq18 Fr18 / Ba1 Bb1 Bc1 Bd1 Be1 Bf1 Bg1 Bh1 Bi1 Fj19 Fk19 Fl19 Fm19 Fn19 Fo19 Fp19 Fq19 Fr19 / Ba9 Ba11 Bb11 Bc11 Bd11 Be11 Bf11 Bg11 Bh11 Fj20 Fk20 Fl20 Fm20 Fn20 Fo20 Fp20 Fq20 Fr20",
+    "blurb": "The twenty-state universal constructor running a seventeen-instruction program that simulates Langton's RL vant with its construction arm: the simulated grid sits above the arm, each simulated step costs a few hundred, and the pattern is Langton's exactly — until the highway runs the vant off the 26-cell base.",
+    "citation": "Turk 2025 §6, Fig. 25–26; table and program from Turk's repository (MIT)",
+    "landmarks": [
+      {
+        "name": "first simulated write",
+        "step": 350
+      },
+      {
+        "name": "simulated 184",
+        "step": 79841
+      },
+      {
+        "name": "Fig. 2a (368)",
+        "step": 158519
+      },
+      {
+        "name": "simulated 1,000",
+        "step": 446131
+      },
+      {
+        "name": "simulated 10,000",
+        "step": 4670411
+      },
+      {
+        "name": "arm exhausted",
+        "step": 4815109
+      }
+    ],
+    "thumbnailStep": 158519,
+    "initial": {
+      "components": [
+        {
+          "pattern": {
+            "_0": "turmite-pattern v1\nanchor 0 0\nhead 12 -27 S 1\n\n................................................\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n...............................................j\n............f..hhhhhhjjjjjjjjjjjjjjjjjjjjjjjjjji\n................................................\n................................................\n................................................\nffffffffffffb...................................\nffffffffffffe.......f...........................\ngfffffffgfcfe..f................................\ngfcfffffgfgfeg..................................\ngfgfffffgfffe...f...............................\ngfgfffffgfffe.....f.............................\ngfgfffgfgfcfe..f................................\ngfgfffgfdfgfeg..................................\ngfgfffgfffffe...f...............................\ngfgfffgfffffe......f............................\ngfgfgfgfffcfe..f................................\ngfgfgfdfffgfeg..................................\ngfgfgfffffffe...f...............................\ngfffgfffffffe....f..............................\ngfffgfffffcfe..f................................\ngfffdfffffgfeg..................................\ngfffffffffffe...f...............................\ndfffffffffffeg..................................\n"
+          }
+        }
+      ],
+      "heads": []
+    },
+    "conventionNote": "The simulated marks match RL shifted 47 cells east and one north. A mark is b or its primed twin k beneath the forearm. The constructor reaches an undefined entry at step 4,815,109. The ordinary two-symbol RL rule can continue indefinitely. The six missing entries in state 8 for symbols m…r are stored as undefined."
+  },
+  {
+    "id": "turk-replicator",
+    "name": "Self-replicator",
+    "rule": "Fa1 Fe3 -- Fd2 Fe1 Ff1 Lg4 Rh8 Fi1 Fa11 Fb11 Fc11 Fd11 Fe11 Ff11 Fg11 Fh11 Fi11 / Bc3 Bc3 Fb2 -- -- -- -- Fh7 Lj12 Fj2 Fk2 Fl2 Fm2 Fn2 Fo2 Fp2 Fq2 Fr2 / Fa3 Fb3 Lc3 Rd3 Lb3 Lf1 Bg9 Fh5 Ri1 Ri16 Ri16 Ri16 Ri16 Ri16 Ri16 Ri16 Ri16 Ri16 / Ba9 Fc4 Fb5 Rd4 -- Lf6 Fg4 Fh5 Li17 Fj4 Fk4 Fl4 Fm4 Fn4 Fo4 Fp4 Fq4 Fr4 / Ba7 Bb6 Bc6 -- -- Rf6 Fg5 -- Li20 Fj5 Fk5 Fl5 Fm5 Fn5 Fo5 Fp5 Fq5 Fr5 / Ri11 Fb6 Fc6 Rd3 Fb3 Ff6 Fg6 Fh3 -- Fj6 Fk6 Fl6 Fm6 Fn6 Fo6 Fp6 Fq6 Fr6 / Fa7 Fa7 Fc6 Rd3 -- -- -- Fh4 Ba3 Fj7 Fk7 Fl7 Fm7 Fn7 Fo7 Fp7 Fq7 Fr7 / Fa8 Re8 Lc4 Rd5 Fe8 Ff8 Fg8 Fh10 Li18 Fj8 -- -- -- -- -- -- -- -- / Fa9 Fe8 Lc9 Rd9 Fe3 Lf8 -- Fh9 Ri9 Fj9 Fk9 Fl9 Fm9 Fn9 Fo9 Fp9 Fq9 Fr9 / -- -- -- -- -- -- -- Fh2 Li19 Fj10 -- -- -- -- -- -- -- -- / Fa3 -- -- -- -- -- -- Fh11 Ri11 Fj11 Fk11 Fl11 Fm11 Fn11 Fo11 Fp11 Fq11 Fr11 / Ra14 Rb14 Rc14 Rd14 Re14 Rf14 Rg14 Rh14 Ri14 Rj13 Rk13 Rl13 Rm13 Rn13 Ro13 Rp13 Rq13 Rr13 / Bj13 Bk13 Bl13 Bm13 Bn13 Bo13 Bp13 Bq13 Br13 Ra12 Rb12 Rc12 Rd12 Re12 Rf12 Rg12 Rh12 Ri12 / Ra6 Rb6 Rc6 Rd6 Re6 Rf6 Rg6 Rh6 Ri6 La11 Lb11 Lc11 Ld11 Le11 Lf11 Lg11 Lh11 Li11 / Ba14 Bb14 Bc14 Bd14 Be14 Bf14 Bg14 Bh14 Bi14 Ba16 Bb16 Bc16 Bd16 Be16 Bf16 Bg16 Bh16 Bi16 / Rj15 Rk15 Rl15 Rm15 Rn15 Ro15 Rp15 Rq15 Rr15 Rj16 Rk16 Rl16 Rm16 Rn16 Ro16 Rp16 Rq16 Rr16 / Bb11 Bc11 Bd11 Be11 Bf11 Bg11 Bh11 Bi11 Bi11 Fj17 Fk17 Fl17 Fm17 Fn17 Fo17 Fp17 Fq17 Fr17 / Bj11 Bk11 Bl11 Bm11 Bn11 Bo11 Bp11 Bq11 Br11 Fj18 Fk18 Fl18 Fm18 Fn18 Fo18 Fp18 Fq18 Fr18 / Ba1 Bb1 Bc1 Bd1 Be1 Bf1 Bg1 Bh1 Bi1 Fj19 Fk19 Fl19 Fm19 Fn19 Fo19 Fp19 Fq19 Fr19 / Ba9 Ba11 Bb11 Bc11 Bd11 Be11 Bf11 Bg11 Bh11 Fj20 Fk20 Fl20 Fm20 Fn20 Fo20 Fp20 Fq20 Fr20",
+    "blurb": "Arm B reads the template below and arm A writes the copy above. Six counters track the dimensions and shift. Control passes to the copy at step 7,537,597. The second handoff follows 7,537,601 steps later, another 26 cells east and 69 north.",
+    "citation": "Turk 2025 §6, Fig. 27–28, Appendix 3; pattern from Turk's repository (MIT)",
+    "conventionNote": "The head starts in state 3. Turk's copy_block_no_comments.txt places template M1 at x 0…33, y −138…−70 and M2 at x 26…59, y −69…−1. M3 lands at x 52…85, y 0…68. Turk reports 7,544,430 steps. Here M3 has already begun work by then. The six omitted entries in state 8 for symbols m…r are undefined.",
+    "landmarks": [
+      {
+        "name": "arm A extends",
+        "step": 153
+      },
+      {
+        "name": "first cell copied",
+        "step": 40717
+      },
+      {
+        "name": "last cell copied",
+        "step": 7425270
+      },
+      {
+        "name": "copy complete",
+        "step": 7456782
+      },
+      {
+        "name": "three identical machines",
+        "step": 7537500
+      },
+      {
+        "name": "control passes to the copy",
+        "step": 7537597
+      },
+      {
+        "name": "second handoff",
+        "step": 15075198
+      }
+    ],
+    "thumbnailStep": 7537601,
+    "initial": {
+      "components": [
+        {
+          "pattern": {
+            "_0": "turmite-pattern v1\nanchor 0 0\nhead 29 -68 W 3\n\n....................................................................\n..........................f.....f.............hhhhhhi...............\n................................f..........................c........\n................................f...................................\n................................f.....c.............................\n................................f.....b...c.........................\n................................f.....b.c.b.........................\n................................f.....b.b.b.........................\n................................f.dg..b.b.b.........................\n................................f...dgc.c.c.........................\n................................f.....dgb.b.........................\n................................f.......dgb.........................\n................................f.........dg........................\n................................f...........dg......................\n....................................................................\n..........................fffcffe......f............................\n..........................ggfgffe...f...............................\n..........................ggfgffe................f..................\n..........................gdfgffeg..................................\n..........................gfcfffe........f..........................\n..........................gggfffe...........f.......................\n..........................gggfffe.....................i.............\n..........................gdgfffeg..................................\n..........................gffcffe..........f........................\n..........................ggfgffe.......f...........................\n..........................ggfgffe...................i...............\n..........................gdfgffeg..................................\n..........................gfffcfe........................i..........\n..........................gggggge..............f....................\n..........................gggggge.f.................................\n..........................gggggdeg..................................\n..........................ggggfce..f................................\n..........................gggggge.......................i...........\n..........................ggggdgeg..................................\n..........................ggggcfe....f..............................\n..........................gggggfe.....f.............................\n..........................gggggfe...............f...................\n..........................gggggfe.....................i.............\n..........................gggdgfeg..................................\n..........................ggdffce......f............................\n..........................ggfgfge...f...............................\n..........................ggfgfge................f..................\n..........................ggfgfge......................i............\n..........................ggfdfgeg..................................\n..........................ggffcfe........f..........................\n..........................ggffgfe.........f.........................\n..........................ggffgfe....................i..............\n..........................ggffgfe..................f................\n..........................gdffgfeg..................................\n..........................gfffffe................f..................\n..........................gcffffe....f..............................\n..........................ggfgffe.....f.............................\n..........................ggfgffe...............f...................\n..........................ggfdffeg..................................\n..........................gfcfffe............f......................\n..........................gfgfgfe.......f...........................\n..........................gfgfgfe......................i............\n..........................gfgfdfeg..................................\n..........................gcffffe..........f........................\n..........................ggffgfe...f...............................\n..........................ggffgfe.................f.................\n..........................ggffdfeg..................................\n..........................gfcfffe....f..............................\n..........................gfgfgfe.........f.........................\n..........................gfgfdfeg..................................\n..........................gfffffe...............f...................\n..........................gfffcfeg..................................\n..........................hfffffh.........................c.........\n..........................d.....c...................................\n...................................................ihhhhhh.c........\nf.....f.............hhhhhhi.........................................\n......f..........................c..................................\n......f.............................................................\n......f.....c.......................................................\n......f.....b...c...................................................\n......f.....b.c.b...................................................\n......f.....b.b.b...................................................\n......f.dg..b.b.b...................................................\n......f...dgc.c.c...................................................\n......f.....dgb.b...................................................\n......f.......dgb...................................................\n......f.........dg..................................................\n......f...........dg................................................\n....................................................................\nfffcffe......f......................................................\nggfgffe...f.........................................................\nggfgffe................f............................................\ngdfgffeg............................................................\ngfcfffe........f....................................................\ngggfffe...........f.................................................\ngggfffe.....................i.......................................\ngdgfffeg............................................................\ngffcffe..........f..................................................\nggfgffe.......f.....................................................\nggfgffe...................i.........................................\ngdfgffeg............................................................\ngfffcfe........................i....................................\ngggggge..............f..............................................\ngggggge.f...........................................................\ngggggdeg............................................................\nggggfce..f..........................................................\ngggggge.......................i.....................................\nggggdgeg............................................................\nggggcfe....f........................................................\ngggggfe.....f.......................................................\ngggggfe...............f.............................................\ngggggfe.....................i.......................................\ngggdgfeg............................................................\nggdffce......f......................................................\nggfgfge...f.........................................................\nggfgfge................f............................................\nggfgfge......................i......................................\nggfdfgeg............................................................\nggffcfe........f....................................................\nggffgfe.........f...................................................\nggffgfe....................i........................................\nggffgfe..................f..........................................\ngdffgfeg............................................................\ngfffffe................f............................................\ngcffffe....f........................................................\nggfgffe.....f.......................................................\nggfgffe...............f.............................................\nggfdffeg............................................................\ngfcfffe............f................................................\ngfgfgfe.......f.....................................................\ngfgfgfe......................i......................................\ngfgfdfeg............................................................\ngcffffe..........f..................................................\nggffgfe...f.........................................................\nggffgfe.................f...........................................\nggffdfeg............................................................\ngfcfffe....f........................................................\ngfgfgfe.........f...................................................\ngfgfdfeg............................................................\ngfffffe...............f.............................................\ngfffcfeg............................................................\nhfffffh.........................c...................................\nd.....c.............................................................\n.........................ihhhhhh.c..................................\n"
+          }
+        }
+      ],
+      "heads": []
+    }
+  },
+  {
+    "id": "turk-sir-sweep",
+    "name": "SIR epidemic: sweep",
+    "rule": "Rb1 La1 Fc1 Fc1 / Rb2 La2 Fc2 Fd4 / Rb3 La3 Fc3 Fd3 / Rb4 La4 Fd5 Fd4 / Rb5 La5 Fd6 Fd5 / Rb6 La6 Fd7 Fd6 / Rb7 La7 Fd8 Fd7 / Rb8 La8 Fd3 Fd8",
+    "blurb": "In this run 20 of 4,053 heads start infected. Every susceptible head has caught the infection by step 483. The last recovery is at step 571. How long do infectious sites remain on the grid?",
+    "citation": "Turk 2025 §4.4, Fig. 14–15; table from Turk's repository (MIT)",
+    "conventionNote": "State 1 cleans, 2 is susceptible, 3 has recovered and 4–8 are infectious. Sites a/b/c have relative weights 0.3/0.3/0.5 (seed 1). Each cell has a 10% chance of a head. The cleaner/susceptible/infected weights are 0.05/0.8/0.005 (seed 2). The starting population includes 222 cleaners.",
+    "landmarks": [
+      {
+        "name": "peak infection",
+        "step": 137
+      },
+      {
+        "name": "most infected cells",
+        "step": 251
+      },
+      {
+        "name": "last infection",
+        "step": 483
+      },
+      {
+        "name": "burnt out",
+        "step": 571
+      },
+      {
+        "name": "scrubbed clean",
+        "step": 3043
+      }
+    ],
+    "thumbnailStep": 251,
+    "topology": {
+      "torus": {
+        "width": 200,
+        "height": 200
+      }
+    },
+    "initial": {
+      "components": [
+        {
+          "randomRegion": {
+            "_0": {
+              "rect": {
+                "maxX": 199,
+                "maxY": 199,
+                "minX": 0,
+                "minY": 0
+              },
+              "seed": 1,
+              "weights": [
+                0.3,
+                0.3,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "randomHeads": {
+            "_0": {
+              "density": 0.1,
+              "rect": {
+                "maxX": 199,
+                "maxY": 199,
+                "minX": 0,
+                "minY": 0
+              },
+              "seed": 2,
+              "stateWeights": [
+                0.05,
+                0.8,
+                0,
+                0.005
+              ]
+            }
+          }
+        }
+      ],
+      "heads": []
+    },
+    "stateClasses": [
+      {
+        "name": "susceptible",
+        "states": [
+          2
+        ]
+      },
+      {
+        "name": "infectious",
+        "states": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "name": "recovered",
+        "states": [
+          3
+        ]
+      },
+      {
+        "name": "cleaners",
+        "states": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "turk-sir-dieout",
+    "name": "SIR epidemic: die-out",
+    "rule": "Rb1 La1 Fc1 Fc1 / Rb2 La2 Fc2 Fd4 / Rb3 La3 Fc3 Fd3 / Rb4 La4 Fd5 Fd4 / Rb5 La5 Fd6 Fd5 / Rb6 La6 Fd7 Fd6 / Rb7 La7 Fd8 Fd7 / Rb8 La8 Fd3 Fd8",
+    "blurb": "Two heads start infected. Three more catch the infection. By step 40 all five have recovered and by 58 the last infectious site is clean. Compare the sweep preset. Which starting conditions differ?",
+    "citation": "Turk 2025 §4.4, Fig. 14–15; table from Turk's repository (MIT)",
+    "conventionNote": "The grid and head placement probability match the sweep. The population uses seed 3 and relative cleaner/susceptible/infected weights 0.7/0.3/0.0004. This gives 2,879 cleaners, 1,225 susceptible and 2 infected. Several variables changed, so these two runs alone cannot establish a cleaner threshold.",
+    "landmarks": [
+      {
+        "name": "peak (3 infected)",
+        "step": 6
+      },
+      {
+        "name": "fizzled",
+        "step": 40
+      },
+      {
+        "name": "sterile",
+        "step": 58
+      }
+    ],
+    "thumbnailStep": 34,
+    "topology": {
+      "torus": {
+        "width": 200,
+        "height": 200
+      }
+    },
+    "initial": {
+      "components": [
+        {
+          "randomRegion": {
+            "_0": {
+              "rect": {
+                "maxX": 199,
+                "maxY": 199,
+                "minX": 0,
+                "minY": 0
+              },
+              "seed": 1,
+              "weights": [
+                0.3,
+                0.3,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "randomHeads": {
+            "_0": {
+              "density": 0.1,
+              "rect": {
+                "maxX": 199,
+                "maxY": 199,
+                "minX": 0,
+                "minY": 0
+              },
+              "seed": 3,
+              "stateWeights": [
+                0.7,
+                0.3,
+                0,
+                0.0004
+              ]
+            }
+          }
+        }
+      ],
+      "heads": []
+    },
+    "stateClasses": [
+      {
+        "name": "susceptible",
+        "states": [
+          2
+        ]
+      },
+      {
+        "name": "infectious",
+        "states": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "name": "recovered",
+        "states": [
+          3
+        ]
+      },
+      {
+        "name": "cleaners",
+        "states": [
+          1
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+# Local Xcode and Swift Package Manager files
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+*.xcarchive/
+*.app/
+*.dmg
+# Local credentials, profiles and reading copies
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.pdf

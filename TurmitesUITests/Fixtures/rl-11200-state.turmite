@@ -1,0 +1,28 @@
+{
+  "createdAt" : "2025-08-12T12:00:00Z",
+  "digest" : "611f7660b168c499",
+  "formatVersion" : 3,
+  "initial" : {
+    "components" : [
+
+    ],
+    "heads" : [
+
+    ]
+  },
+  "log" : [
+
+  ],
+  "name" : "A-rl-11200-state",
+  "notes" : "",
+  "palette" : "Paper",
+  "rule" : "RL",
+  "savedWith" : "scratch generator",
+  "state" : "YnZ4MkZJAABUAVANAIkBMP3AOCOPyQIwsAAAAD9YYAW\/wGEVFUFBEXCeXM1GVY+S63dAu05GlxljHTwGq\/sHWLtNtAqABzkACgAAAAC8Lg9KW3oEMOGiAJQCnT2CNwAAoEfAnC0AHAHcAQUASgGYBYB2Uo5me0SZMHtxROd8ACZtueCoR6dlQilQAAAAADpbAAAAAAAAALgDAAAmAAAUCtAjACgthXkEBeZR6VGvnwcAAABcRgpGJoRAJOarMBGFgHm\/nOXOdf\/dOPQ2nayfI4V\/Mkre6dOPoVe0L9CSRKgB2s4kKrOIvdDXV2yMQxtBq13F0MXbFBYmDXdR9yL6nd0vkMGWIuFxXSNmbBeNiZdqS6G4QlPhFeaVO\/a1p3i\/M7KtKvm1AInaZAvD\/1VXry6KglTQ0pb+\/+x0vShUXIlVwhnFAc68psxpvqlYQ0izIU1fbAUc6q82RG+WSqRCDer74jxSn4jR1FksqOd8gZ5LD1gOGVqQGH0Z\/gtrlpxP0QQEUA8AAAAAAAAAAACAIQCoLTZHadEFV5bCIzDWWCZvgsqmRfIfpVHoyqK\/cagvaWnV\/\/fp\/+\/fv7mFzqvqe4p+bUB\/6POnQO0V+hvzenC4eGIKFJUh4NU58gZGI\/eR3y9QuCA4nLja5+sM+eBCJPgO+hMjW\/wGBTrmNcCyZFS0P03gG1l6IH8LPHukwJ+7Cw\/b3haROfTaA+aDfwp0jvFR86R8SmW4QSPZtqQbjgvlONzg6E9xlpZo2GMzDBIlUwe54AUG2wuK+lEacy6S8H1hA1viBWLtzdEmCgvzwaa1IVi0b5Pw\/5xF8CuPEgco5JmHkGbo3UwAWym+GFCAtj0yB2Zq9pyAJ7TgsiDJecz0YqAvoIymOxdofAk\/9H3B8MmnmOEIVSN8lm2vTIuiN3KKseJh8h+jDEHE5jBH5qBMfUYko5h2BBQoygQ7cdCPZzYeiZDlEyyaFWtz0PjQcwih+NJ8BQRkmJflXM4RJFTMN1Cm+IIH5AkPkcdbmrP6LB7u\/C2\/ODUxLwN5MY2SPbLAJF\/ADpoxD7W0CP5TMh\/h7QHBGQ+J16GPPcm9iUtpcx7kT8kJ4oPj6R8q0snKGBhZ517yGwRjnMdoS1dJCRZW86eHZnqhxFa8ID9Ah1lIfhoQMoAJNSbZRkwDgAlp2X37XR3tlYxmqwzhZtgyqD3NNkQyXn1Niqh5APwEPYPp\/z\/rC5FNpmWSt7COhQGEeOJI6TjIlG7UwsHLnw3gEyBM7Mtz1gBJYxZM8swyp3InFdF0zJ9DXg93kOmhQcf32DBbzcVjRffy4h\/bL+tKf3AU+ZBBGXrw8TGilfwfksTgNy43wMlkeMAAaIoxARHILv5gJDlGJ6AMaTAFMKL4UcBkIIjl1QSCk3kHjBfthgOQoSFCAVx6P+aaCpf\/f7lUQm80h6GlgdX7hkmb1uv9sTeQuM75UCdiiQyIexCGD2J2eCQ=",
+  "step" : 11200,
+  "topology" : {
+    "infinite" : {
+
+    }
+  }
+}
